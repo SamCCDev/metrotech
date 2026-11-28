@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-11-28",
+ "hora_utc": "18:40",
+ "segundos": 296,
+ "fichas": 41,
+ "abren": 36,
+ "nombran_el_producto": 34,
+ "con_fecha_del_dato": 13,
+ "no_abren": [
+  "dg-cable-doppelmayr",
+  "en-brt-abb",
+  "en-cable-doppelmayr",
+  "en-metro-abb",
+  "sc-cable-doppelmayr"
+ ],
+ "proveedores": 18,
+ "novedades": 31,
+ "proveedores_con_rss_propio": [
+  "Clever Devices",
+  "Kempower",
+  "Trapeze"
+ ],
+ "errores_de_novedades": []
+}
