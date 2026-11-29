@@ -1,0 +1,30 @@
+{
+ "fecha": "2026-11-29",
+ "hora_utc": "19:01",
+ "segundos": 306,
+ "fichas": 41,
+ "abren": 35,
+ "nombran_el_producto": 34,
+ "con_fecha_del_dato": 13,
+ "no_abren": [
+  "dg-cable-doppelmayr",
+  "en-brt-abb",
+  "en-cable-doppelmayr",
+  "en-metro-abb",
+  "sc-cable-doppelmayr",
+  "sc-tram-thales"
+ ],
+ "proveedores": 18,
+ "novedades": 18,
+ "proveedores_con_rss_propio": [
+  "Clever Devices",
+  "Kempower",
+  "Trapeze"
+ ],
+ "errores_de_novedades": [
+  "ABB: Google News: HTTPError",
+  "Alstom: Google News: HTTPError",
+  "Siemens Mobility: Google News: HTTPError",
+  "Thales: Google News: HTTPError"
+ ]
+}

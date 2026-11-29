@@ -1,6 +1,6 @@
 {
- "revisado": "2026-11-28",
- "desde": "2026-10-29",
+ "revisado": "2026-11-29",
+ "desde": "2026-10-30",
  "origenes": {
   "ABB": [
    "Google News"
@@ -62,59 +62,27 @@
  },
  "novedades": [
   {
-   "proveedor": "Alstom",
-   "titulo": "Los nuevos trenes de Alstom para Rodalies logran al fin su homologación - El Periódico",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaUpqS19FU0ozbndmalNfcWFLaGJhY1dsX1lPbUYxREJRMkgtZGlzLVRzX25OV3JHeXdMbHEwdmJDVUxCeFZmVGMxczZjeDRNSnV0SXVjUlJhSFhtTFpvNTRvWV9CRFNmNUlSdXl2UmwtTHFweWVKdTZsUWZlM3FqX0FCaFpOZDhPaEJCZVFydmctQWtXZ25kY2pjRm04Z2JKU3BrVThzX1FaUWtnVEhj0gGvAUFVX3lxTFB5aXFBTTRlcGdnQ0VGazU4YWFRZjVvc3B2Yl9IeHptcUFlTGdBSzdxMFFrWnNtUWt6dWtOMG8zZV80WWMtUld6elVjOGJFWjluQy1SUzBLNnhXYnpJSUpWT1FVWGF4U01zWDBtQ3gwanpQVXdXWkxqSTNNOG85U2p3TXFMenRnZnM3anIzYWljTHJ0UzdlZlFoX1YzWDg3bVZEaV9uWE5zWVRLS0R6SHc?oc=5",
-   "fecha": "2026-11-25",
-   "medio": "El Periódico",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Alstom",
-   "titulo": "Alstom logra la autorización de Europa para sus nuevos trenes de Renfe - El Economista",
-   "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWk45R2YxTzQ1bkNKUE5fRTh0d2NRWWJTbHk2RDNrOHhDek8tYzY3anktSXdVaHIwMGZoY2x1RXZrNVp1Rk1nb2VUMlA2cW1zSHZtU05zREVQVVdTX1VRb0xiUFl4V1dCMEt5UUlqSEVkWHlvcWVxWGc5MFdERm5PSVRjVG1uc0ZSSXg0eEhxRzd3OTdJY1Y4UXNldXJzV0ZCbktEMVRGaUdZbnRSYXRjeC15bndZaTVpT2JNNm9SS2ZDM1hUTDBKYVZ4YmVRV0IwZzB2aHhvS2d2S2Y3dkpwVzYtLWlwVnNrR1FDYzlQelpBX3h6MWVfc2ZOWEhmYXPSAeoBQVVfeXFMUHBZczY3VmVvcUEtMDhaSzVpNE1BVGI0Z3F5WWdqbWRTUGtyWkQxS1BFSWpDYzBsejQzMm1oUjRQaWQ3UHM4TkN3RXNfR3FVTEptZVlpQ25DUWlLemZ1ZFZ3b3JmdWFBYkpzbEE1VUNDdmZWemoxaGY4Q090TVloLUtCX0VUOG9SMlc1STlNakkxWHVIdHVfa3Q5dlZVY0NoRkMwdEx2QTZ6N2VkZFpwZUI3Y1R6Wkp1cTJFV085Q0FPdzgzdW5fYWFXX3ItblZBNWphanBNY2xSUUhjZVdOVXhQdnlCVGY5Qk93?oc=5",
-   "fecha": "2026-11-25",
-   "medio": "El Economista",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Alstom",
-   "titulo": "Alstom se postula en solitario para ganar el gran contrato de 412 millones del metro de Barcelona - El Periódico",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSUJvZG5FNnZwX1lMQkpfbjFZU3Y4VW5fTFRneGRaOUlPdzRRRHFIbi00VF80N3p5cnVveVdjMVprMXc3dHZHODNDb2VCZENZdlNSZUFQdTdCMjVIUFRPRElJbjk5MVpJazBsVjkydDBhTHJ3bU54YVA3MjNWeTVNenB1a185ejRlQXVaMUFOUWdNaU12TFc2dHNjQnduNzJCMXVyMFo0TDhYVzBYMVgxeTRn0gGyAUFVX3lxTE1jSTNWZWJUS1dlOHFDVTc0MHh6a250REVNd0J1X1QwUWFzX1lGbUhjSzNzeUtBaUx0TVlyZ1hRc1VhUlhCdkZHaWlhU2ttend0dlZjbVU1NElXbWdEaURmalMxWXI5ekZyeFVCdTNhRjJrVWdWZlVBejh3dF9PaWtSMzRtZWRtU2RxTUx6NFdYZFpZUWZlMk9NTHlHa0NfZXNsSGhLN0xrNml6ci0zYTdmMlE?oc=5",
-   "fecha": "2026-11-24",
-   "medio": "El Periódico",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Alstom",
-   "titulo": "Alstom, sin rivales en el mayor contrato de la historia del Metro de Barcelona - Expansión",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMzNTX0VGZUlUeVgtZ2pjeng1aU4yVmNzOXcwRnk1eTQ5MXhXR01CMmdrMnVJelE3YmU5YmdYN2p0Y0treDAxeTdFQVkxbTRnNGl6UGdPWEFtcFJOLTNVTnNFVEF1RWJaUnVpY0MyUVVJYWVWUXpWT2JCLWdDNXRMNEFOMGRPVlJmT1R6MDBueDhiMlphSlN5Q21OX2VtcWdhOUtiZW1rVFJIQdIBqgFBVV95cUxQMVFBWFVjNklDQ1JNbTdPVFZvS3A1Mm9NeWQwQlY5NnBOWV9yZUxCTXZoUDljNDhwTjFUMmVCRnFGMjNiN3FwSjdkZ0tmbUNLa0hNTmxzdm0tUUdFT0F4d0JYNDBsdVNpVTBJU1JWcklTLUZHcW5BNzlnNVhfTzdBX01qbWVjQzRCd1dDN2xtWVNsODlrVUxjQWRTTDR6WFoxNEZBLXN5NHZwdw?oc=5",
-   "fecha": "2026-11-24",
-   "medio": "Expansión",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Alstom",
-   "titulo": "Alstom y Talgo competirán por los trenes de alta velocidad entre Lisboa y Oporto - La Portada de Extremadura",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN2VaVHlvY1dfajFXR01iU1dDenU1UVZrVktqbmpYSFBpbTA3dWpXWXRQaURoUmMyTzVRYjM2UE5WMW5ZUC1CdEZsUFh1RFRSbUpyVFdzei10ZVVicERJMEVLQjhDVmtYNHJKZzQwY1FtUXdTS2NTNzZteGtzZG4xN2E1MVR6eUQxTi1tR3dLXzZQdkx3OGRua3lhN2NfcTctS0V2NHlPbnFRcG1MX0VqWVFvdnFBNlZiRzBMakJtcWRtLVV6cS0xSV81Z2g2LV9RUFBvU2s1aw?oc=5",
-   "fecha": "2026-11-24",
-   "medio": "La Portada de Extremadura",
-   "origen": "Google News"
-  },
-  {
    "proveedor": "BYD",
-   "titulo": "El BYD Tang EV debuta en China por 24.300 euros con 205 litros de maletero delantero, 1 metro de espacio para las piernas en las plazas traseras y dos pantallas de más de 30 pulgadas - Autonocion",
+   "titulo": "El BYD Tang EV debuta en China por 24.300 euros con 205 litros de maletero delantero, 1 metro de espacio para las piernas en las plazas traseras y dos pantallas de más de 30 pulgadas - Autonocion.com",
    "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IbHRsdlFmWEYwNU1wci1KTzRlN3pDcUNONUVGc2JrLWJxa2RVZG94NWFUZ3NSUTlnZ1JLNnV5WkxyT2JSdmZCc1kwZUNnU3g5SGZkMjgzX0JJMXB2Y2VyN01QQmtkbnRLUldCTg?oc=5",
    "fecha": "2026-11-25",
-   "medio": "Autonocion",
+   "medio": "Autonocion.com",
    "origen": "Google News"
   },
   {
    "proveedor": "BYD",
-   "titulo": "Bus Simulator 27 recibe dos autobuses eléctricos BYD en un DLC gratuito - Foro3D",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORG9iZnFYQmctbTZOTGJRV0gyNXdISG1idHU3UTJSU2VFVG5RMnA4aWo0cFF5R1ppUkV1M3FUeFhXTUoyNTQzTWZjNmhpQm1McXdxQ0F5akx5N1NaUEFPTDJiZlRPMFNpTVVFUE5DOVdidHdpRFVQdi1MRXVwOUNJTld2Qkd4ZlZsTDFhU0FVQzZkbTM0X2lQSWJSdkpQMVlKUWtTa0MxakUwS1c2MXc?oc=5",
-   "fecha": "2026-11-17",
-   "medio": "Foro3D",
+   "titulo": "BYD alcanza los 3.000 autobuses eléctricos entregados en Reino Unido y acelera su expansión en Europa - carrilbus.com",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZU4wWUZRZTBvVTFjV1ZsT2VJQ2l3ZVJSRVhYZnpwWU93LW9ETGlpMzNiYkRST2ZIbjhvMDhpcEpURy03VDU4NG16WjZ2bnNrWk5CS3ZidDNoaDFxSDVmV0ZwQUY3OTZjZWExc1pzdmhuSzVFdXdQS0pzcTVOYk9JOGtsS0g5Z3QydG9BM2syV0pWa1V1UHlhMXlPYkM0TS16Rl9XUnNLUkdIQ2RlVVZrNlVJSVNCSVM1V3VNaktxMno?oc=5",
+   "fecha": "2026-11-04",
+   "medio": "carrilbus.com",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "BYD",
+   "titulo": "El autobús eléctrico BYD C12 DUO acelera la transición del Reino Unido hacia un transporte público sin emisiones - Diario de Transporte",
+   "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVGx5MkhYVkdDTTVFbGJubkJZdjZwdm9HMXUtNU9mNFl3Sk42ZW80ODdyY2l1OUlOSGtKMXN4NnNpZUtXVmZrMG5LV2JRb0ZuNm1XZWFWLS1hcHktZ3pyYlVDZHJaNmtKeU0xcThSeHgtN0tDbUJVWm9Mekx0NS1PYU1pbU9ZMHl0eW1kYWxvbEJ0aEZyeUROY25ZY3BJOXR2MmpCZWk3NEM1UUZfWGhObFJ5SWpoVVZ6Rm5Bb3QzRFUxVVhZR3FaUVhMYUgxeFNNYjlUNm5JZ3RFZnBBeU1NZlM4aWNpbWx1anBnUXV0NUJlSGhubERUb1Yyd0JiT2dGOExHNXZXcGhGSk15?oc=5",
+   "fecha": "2026-11-03",
+   "medio": "Diario de Transporte",
    "origen": "Google News"
   },
   {
@@ -127,10 +95,10 @@
   },
   {
    "proveedor": "CAF",
-   "titulo": "CAF sustituirá otras 1.292 ruedas del metro de Bruselas por un desgaste prematuro que provoca vibraciones - Anoticias",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZk1MM19OQzg5dlBvTE1rRkI2Nmlza2ludVJJUThiOGI5b1dlYVlET2Z2SkxXQjFyX3daMlNvWE96dzN5VnliQXFBOUduOGFSUDcwalU4cWgwUVVXdkJNV3dHZFNTUkxnUUtaMFZsX0F0VWVvZVRHdFprSndJVlNZdDhwUXpiWlF0cUxndkYzYTZlQ3I1cURLMHpUU0RkN2RsQ1J6SUtyX1lxdFEydU9IQ2FNSnhCV3lIcVhORlJDeENZZl9ZSGF4LXBLMXBqaXVNV3h2NmRQb3AtbUd1bFhoZ1ZzaWQ?oc=5",
+   "titulo": "CAF sustituirá otras 1.292 ruedas del metro de Bruselas por un desgaste prematuro que provoca vibraciones - GipuzkoaGaur",
+   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNGlVcTlhVW9Ib1U5bVR1Wi1zN0ctQV9IRFJBUmFtYXVFNmhsa1hnZUJHVVBUOGxOZmhYSWxkLUpSSDFaMU5ScnVHcFotMDIxT1NGbUUzLWdZbWZlcnAtX1p2QVFORjRYWEJ0TnVxcDV5MWpHY2tIR01oRkpmVm0xSldqMmV6RnJTaGY3d0dRN0FndWd2YW42dnRuSkdmMFM0OU8zTHNBZFppS2t0TExRZXVWeDZMZENaYUV4Wk1FVmtSd0VNa1JZeGR6NFdmU3F1WGRmbnlyNGFnYk5EbzI4Z2cwcGQ4TTdQai0tczlsUWZJTHNyYzZFRl8zeEs?oc=5",
    "fecha": "2026-11-20",
-   "medio": "Anoticias",
+   "medio": "GipuzkoaGaur",
    "origen": "Google News"
   },
   {
@@ -159,17 +127,17 @@
   },
   {
    "proveedor": "Doppelmayr",
-   "titulo": "Doppelmayr Panamá Corp. es recomendada para construir el Teleférico de Panamá y San Miguelito - www.metrolibre.com",
-   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYU4tYmNoSkp3d1FtcEQzWlFJVkV1VThOa2l3SFpncWNobzVWVGN6UTRGVFJSZ1laRmxaaGNOVTNkTUc5S3loVmdkbmctRjNrV0prdmpwaExoei1FaGxyRnpXRTg2U1NzRGhzbHFYZHY2RVNRQ2dWN2dVMjA2WGVzaFdGQ3BlaDVCaWEzaEJWZlFqdXhnay15VlQwNjh5SWF0eDg1Mno5alBWTXBEUjFTajhseE8tRk5pOWNXR3ZlS0ZFSjNrZzdBOWVHd1RpdFVScHFreHVn?oc=5",
-   "fecha": "2026-11-21",
+   "titulo": "Proyecto del Teleférico de Panamá pasa a la Contraloría tras la firma entre el Metro y Doppelmayr - www.metrolibre.com",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaDhGS1V6MVRtWUZhdWVhTUpwTkVBX1pXMGZRZkFJN3hfSkRmWXVUOGhhQmM5d0FvWU1ab014MHNWU21PV2FIRXZfX1dORVFoMWhoVnhTT0J2RmJBSjdScnh0MndVYUxUWlktWkdVaHJfbmI3VmJVYUo2VXppUlZaWmxmem1UU1ZQdFU4eXJlSGxHSGZoQUNhMk8yRUVnR1gtUW5JVjBDOHNfZlU1b1JIajNxR216c0ZRbWZWZVNUcWdqNEN5M29ydWpKc3VUMkpYbzB4WDlmZlk1ZXFE?oc=5",
+   "fecha": "2026-11-26",
    "medio": "www.metrolibre.com",
    "origen": "Google News"
   },
   {
    "proveedor": "Doppelmayr",
-   "titulo": "Proyecto del Teleférico de Panamá pasa a la Contraloría tras la firma entre el Metro y Doppelmayr - www.metrolibre.com",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaDhGS1V6MVRtWUZhdWVhTUpwTkVBX1pXMGZRZkFJN3hfSkRmWXVUOGhhQmM5d0FvWU1ab014MHNWU21PV2FIRXZfX1dORVFoMWhoVnhTT0J2RmJBSjdScnh0MndVYUxUWlktWkdVaHJfbmI3VmJVYUo2VXppUlZaWmxmem1UU1ZQdFU4eXJlSGxHSGZoQUNhMk8yRUVnR1gtUW5JVjBDOHNfZlU1b1JIajNxR216c0ZRbWZWZVNUcWdqNEN5M29ydWpKc3VUMkpYbzB4WDlmZlk1ZXFE?oc=5",
-   "fecha": "2026-11-17",
+   "titulo": "Doppelmayr Panamá Corp. es recomendada para construir el Teleférico de Panamá y San Miguelito - www.metrolibre.com",
+   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYU4tYmNoSkp3d1FtcEQzWlFJVkV1VThOa2l3SFpncWNobzVWVGN6UTRGVFJSZ1laRmxaaGNOVTNkTUc5S3loVmdkbmctRjNrV0prdmpwaExoei1FaGxyRnpXRTg2U1NzRGhzbHFYZHY2RVNRQ2dWN2dVMjA2WGVzaFdGQ3BlaDVCaWEzaEJWZlFqdXhnay15VlQwNjh5SWF0eDg1Mno5alBWTXBEUjFTajhseE8tRk5pOWNXR3ZlS0ZFSjNrZzdBOWVHd1RpdFVScHFreHVn?oc=5",
+   "fecha": "2026-11-21",
    "medio": "www.metrolibre.com",
    "origen": "Google News"
   },
@@ -199,22 +167,6 @@
   },
   {
    "proveedor": "Hitachi Rail",
-   "titulo": "Hitachi impugna el macrocontrato de trenes AVE de Renfe a Siemens y amenaza con retrasar la flota - Merca2.es",
-   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNXy1FYlMzU0kxalN5WHNaVkNNd1B0aHBpUDZRMXpqSFc0RWpPSVgzUk1QR0JhaUFLM294M0dsWHhxSXFTOG9RX0REUDdqbmw1cGs3enBORWZkcUxmSG5wT3RUWnY1WjlHNjBwMXVhTG0tTE12d2JfWmZodWFRZTdmX29fRnVHSVBRQVE?oc=5",
-   "fecha": "2026-11-27",
-   "medio": "Merca2.es",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Hitachi Rail",
-   "titulo": "Hitachi Rail modernizará corredor ferroviario Saltillo-Laredo - Mexico Business News",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNXZQVERaMnBTdERwQVlfNl8yOGpzQjBlRHlqbngweGt3NUpMNmhWOU1pZkZyVWt1bGlWVXY5Uno3MXRKUkxwMXUwQlFlMXZzTWw2dDA2dGVnQmhpRmNhTVRJMHR4ZjdaamlHcmk0OGR1aXdtM0d4MF9uSUc4Rm14eEw4aDlWczZ5OF9aaVl2N0VBRUVkbGp3cU5taGxWWkRCdzg3bXBhRzRLTlgza3Y3WWZB?oc=5",
-   "fecha": "2026-11-24",
-   "medio": "Mexico Business News",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Hitachi Rail",
    "titulo": "Hitachi e Iryo envían a la juez sus diagnosis del accidente de Adamuz: el tren iba a 203 kilómetros por hora antes de descarrilar - ABC",
    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE55ai11dVVRVEdfazBxLXhfQmZXMjJqZ1hMcktOZWdDTkxDcDNBNHlfYmxQdFlkVXg1ZzcyRmpkbTctMkhWU2JGNkN5Z2UzNDJMQW1NblpzVkhLQ3dYODVMb3g4OVZOVkszVnlJUTUxR0FvUC1BaExGbkgwYVRPYWJaZ2lBV3MxTWFJOFFSMmpNMW9maVlTVmhDWTFmWWJoWDB3azExZ2ZpTmttWWU3NXp4bjFVZjJYTnpJ0gHAAUFVX3lxTFAtZUFrQ1MwUGdjcU0wNy1ucm1GUERhSnlBcEpsYUZSQVREN0NnWjlwUm9XR0hLWDhnTkRPOEFuNUdfM091NHo1dkhGT080bmNYLVd6WFFHWUNXVFVyc2FLemVTaGdmUWptUFhjQ2pDaDlSYURUYXFXZXhxLWJsRmxZeldVZnBqVzBFNlpkeE94UlF5elJhOXlYUTE2ZGxUV3Q5MVZOcFdjMEVlNzNLSEczUjZtM2xhSld2aGRNYjZMZw?oc=5",
    "fecha": "2026-11-19",
@@ -227,54 +179,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1kzYjhWaWNfZnVGM1FwbGcxdXJhN010SWJlbC1NRVBLYUJFaGdTSVRmX1M1V1BiT0NnZE1hc0E2QTRsazNwdFFzSXRYWGg0OERuTW4yVmZBUEtDemg0MGxWTThHS3oxeUpnR29BUV93M3l0dHB0dC1mUmU5WkJoaXJKc1p0MDkyMDM5aGUwMmNjdUhzN0ptVzhJZ9IBmwFBVV95cUxPQVAwaGJSakJPZjd0WUJWblpiZnJKdnB3M2tNWEZQalVYRlg5Nnlwa21QU0tjOEJFRUdpTUZPM1lCT0lWUHZCcUZQWXBIWlBKMjN0aV9HUy14Q2FxazhqeXNZeTMwOGNXZjVvUGJlVDZVRE1pSUJOVFNhYXFwdmVRQnNnNnY4TmxvN0RpOGhoMVZLcHFiWEVBYUxQNA?oc=5",
    "fecha": "2026-11-01",
    "medio": "El Periódico",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Leitner",
-   "titulo": "Aval ambiental al teleférico de la italiana Leitner en la Ciudad de México - Puntodincontro",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzFJSjdLa2xpWHlnZzRuUXRod3lvVHRkMXRFbmJwdjVsS0hiNnA2TXZ3bHppQndHNGRQSXkxWXR0NVB5OUpYTUN5S3hEU3FxNUZmWDFHUzI2cDVnakc0ZmNWQ2s5NGQ5OGFGMzFsR29VcVpEWmdheHNzVlFsYXlrbjk2Z0tKcUFHTVlZZklQbHgxSFh6SzRta0JDNTBhSnJ3d0tVTFRVU1dSSlZiazhYbTZkbmtjQQ?oc=5",
-   "fecha": "2026-11-25",
-   "medio": "Puntodincontro",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Siemens Mobility",
-   "titulo": "Hitachi Rail impugna el pedido de nuevos trenes AVE que Renfe otorgó a Siemens - El Economista",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSTQ1cElXcDNqamQwOWF5NkpQak1va2hRODJ0RmMxejl1MkM1QWgyZWdkZEVhMmkzRERkLVZrY2tyMk00dDliVS1aaG4tSDFaVURkaUZMOGFWTk5HaXVvOUc4N0pPSzc0TEhEeE94a2tlTjJqbmVkOGpCdXMxbkJEM2JlZFgteGVOM09MVU1kTFVSZ3pRb0FOT3hqR2FpaWM5cVN1Vlk4ZlBJdkt1d2lkSE43TFFPRmlZYjl6QWpHVXo1VmNLTkcwb2poTUZsWVF2ZWZ5NHByOUwwYTNfQi1OS2RkNjYycG5zcXJJ0gHWAUFVX3lxTE1EeW5fWTVWR0s2eTNjNW95VEt2VXJwTHU5RHZkYmsyOE5RZjJjaTZlakxVUjFVaFZaOGpWSGF6QmFaYWZ3cDNBOTR6QkZrUzB2VWVDNjkzNVRfZzh5OXlFTHhzeEtqc09kblEwZHo1TFV3enZvTjZDNEZXZGJBVGtWamRTTFhLNlg5cDJ0THA2a0ppWUhKdEluU1QxMFJmLW9wbUVmNTVsRUg2M3h5SDlxRXZrRkZTaElFdE15LVpZRlJZMHlnUWxCSzRLMU44cFctTV8xMWc?oc=5",
-   "fecha": "2026-11-27",
-   "medio": "El Economista",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Siemens Mobility",
-   "titulo": "España: Renfe compra a Siemens 30 nuevos trenes de alta velocidad - Transporte y Energía",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdEtSS044VzdkTHAwN1F5ODl5bnJ6UF9sbFR0QTloV0h0aVZSM0xOazZZVTRhWHZPQUF0cWxzT0k1QllydFRtYUpKeEthd3VVd2llbmg4LW9hNWVRTWg5XzlRMFgwa0ZfdlltUGlaQmxndnBYZ1kyd0FEOVREVEpyWDBhQ0FZSTVmaFVDU2wtY21ZSjUzbnRORDRWUy1rblJFWU9lTVd6WVlySXBheGtibUVJY2V0RzlfMVByZjQ5bzlHbUxlX2JR?oc=5",
-   "fecha": "2026-11-27",
-   "medio": "Transporte y Energía",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Siemens Mobility",
-   "titulo": "Hitachi impugna el macrocontrato de trenes AVE de Renfe a Siemens y amenaza con retrasar la flota - Merca2.es",
-   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNXy1FYlMzU0kxalN5WHNaVkNNd1B0aHBpUDZRMXpqSFc0RWpPSVgzUk1QR0JhaUFLM294M0dsWHhxSXFTOG9RX0REUDdqbmw1cGs3enBORWZkcUxmSG5wT3RUWnY1WjlHNjBwMXVhTG0tTE12d2JfWmZodWFRZTdmX29fRnVHSVBRQVE?oc=5",
-   "fecha": "2026-11-27",
-   "medio": "Merca2.es",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Siemens Mobility",
-   "titulo": "Sacyr y CAF fichan a Sener y Siemens para el Metro de Bogotá - Expansión",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWNYeGkwSmYxazZuak1JaHM4OWUyb1BDTkJjbk84SFZDNm11anhIV05UdUVKN0lscm56ZnpKTk1HajJyWk1HN0VfOTFlYWdyZEVpWk0xLVZQLWRUVXRNODdLdXBCWWY3WEZ0MDhwQjBTUFlVZXZnWG0taFcxTng3Rkp0bzR6bXJWSG5jN1dXSDRfRURkSWVYaEt1Qy1keDh5LWNtVnhkQW9ZR3Fya003d3M1ZUZ4MkNf0gG4AUFVX3lxTE1hRmZhZkx0MURJLTB5VzNBSHFWLTh4cFNETmd5NkpEU2dvOS1sVlNfOGFVZEVDMGFxeVpyY0ZDbnM3SkdVZmFvNEtxTlRldUZlM1BsSEVRcUpKek5WcjJUd0hzVFlZVnpvRTV3a0ZTYVcwM0dzLWRCVE1paGpEdFdqWTkzdHFrdmtTdVo4QlV1dzN5UzB5Z0lLSXI4NXkxb1ZVcktSOEZNRGwxemlFejItTm0zYnMtRW8?oc=5",
-   "fecha": "2026-11-09",
-   "medio": "Expansión",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Siemens Mobility",
-   "titulo": "Siemens suministrará 113 trenes de baterías para descarbonizar el transporte ferroviario en Baja Sajonia - Interempresas Media",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYmZiOTJYVlU2N0hudUx0LTR2YWkxTW5vcGlFbjNVNkNwRG5KSElZMEJXV0dqNWZaLXA4aFVfcnNhSkJsdUZyTHZKaW4xelI2SU9aYXVndWJjaG9fVmltMHNIQ19kV3QxQWRIQkRXX2ZmVlhlUnRFazZCQlBJTlJlSHBwSFpVWUMtNjNNbTNGZ1M2cDhBX1RTMTBRQjlzTnB5a0N6MUp2VHVldXdRekh3WWdLTGkxYkpxX0p5aENrc2s0R1RmamJ6alJVNTJITTFka2ZKcVhKNnFrUQ?oc=5",
-   "fecha": "2026-11-04",
-   "medio": "Interempresas Media",
    "origen": "Google News"
   },
   {
@@ -299,14 +203,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzNBcEc1MXFTQVd3SFJCT0c3LVFIYTdGenh2cWFYTkF5VURkcWp2N3NqcHFFQ29DblhSZEhaTl96MF9IQ2ExcHctTVI4RnFPY2lhQVVEOHVIajFMUC1QZE1YcGlrbGJRMDJDVVBsSFM4NzdGRWlBamN2SFpTd3RLWDg0cFFyZm95cUpMMV9JYkZoSm50emI1blNLYWw2NF9NQjRyZ0REY0trNDF5?oc=5",
    "fecha": "2026-11-10",
    "medio": "Foro3D",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Thales",
-   "titulo": "Dos directivos de Adif vinculados al caso Koldo avalaron la oferta de Thales para renovar la seguridad de la red ferroviaria Madrid-Sevilla - Demócrata",
-   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcW5XdU5kbXpSaW81UmVwWW56aGJJZG1KMkhTS1F1b1BtWnFVdFNXOHhvQkxCQV8wdVROREc4b21pbzVZdklOb2tMekh0Yk8xV2JvUUprX2R1aEtSM2dxeGJTcUhETXJSQm5GM1cwaHRKdExVeXpBVk9ld1NXOTVmbzRwWkRXcFXSAYwBQVVfeXFMUDB5NVNEc0FZNlAzUVVBQVVKQ3pZdmp3dUh2RndwRDZyQnoxSjdmcGw1eVdhRzFtUUNSNDJfQWExRGFPV0FuMGhSLTVzVTJmTTdrYXNIeW9nTG5veERlTl9wUHluNjFHSmF0RVFHTzRvQTNvRnVVd2N6TndxbDV5MFBCYnhuREJnVlNRMlM?oc=5",
-   "fecha": "2026-10-31",
-   "medio": "Demócrata",
    "origen": "Google News"
   }
  ]
