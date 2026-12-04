@@ -1,15 +1,15 @@
 window.RADAR_DATA = {
  "version": "0.2",
  "generado": "2026-10-28",
- "revisado": "2026-12-03",
+ "revisado": "2026-12-04",
  "nombre": "MetroTech",
  "novedades": [
   {
    "proveedor": "Alstom",
-   "titulo": "Alstom gana el contrato de trenes del metro de Salvador tras el colapso de la oferta de CRRC - Noticias y Estadísticas - IndexBox",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQzFxX2dXV19Ma205Q3BtSEcxaGI3djFWdjlfRk9RcW1yZGNRR2xTS3dKMXFVWkh4WGp4V1l0QmFFM2ZEZG8tM2JISkRXcV95NC1nQXl2dGJidjJxcWtPWkpPUEtMcVlETEg0MlU4Sl9EVnNZR21OdlpkR3RBT0xZVVB6ME55RUJ4Y1BGaW9DUlZnbkNCbHl0NmpNOHBadVk?oc=5",
-   "fecha": "2026-11-30",
-   "medio": "IndexBox",
+   "titulo": "Alstom To Continue Extension Of Line 15 Of São Paulo Metro In Brazil - TradingView",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVGd5aUxZNHVacUkzM0EwUmVmQTkxSDhkeUxRX3JJVmRVeWtOV2tfLUFzVHM0RmFsR0ZwTFVTemhKQXkzczNMZUxVRk0xdWU5X2RqdDkyVUhfc0Y2ZmNnNTZWbDdFOEdYTDF1dWs5eVlkcXJvZHdhbUZYT2xfbWcyMFB3d0RobEd0T2dGSk9tOEp2TWlua1ZMUDlReVVLZWs1WWR4eWdqZE82WGd3aUdQNTdqdTFYWnQ4VEhLY25QUDFhblluM3lIRkJxelNlWWR1WXlz?oc=5",
+   "fecha": "2026-12-03",
+   "medio": "TradingView",
    "origen": "Google News"
   },
   {
@@ -45,11 +45,19 @@ window.RADAR_DATA = {
    "origen": "Google News"
   },
   {
-   "proveedor": "BYD",
-   "titulo": "BYD alcanza los 3.000 autobuses eléctricos entregados en Reino Unido y acelera su expansión en Europa - carrilbus",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZU4wWUZRZTBvVTFjV1ZsT2VJQ2l3ZVJSRVhYZnpwWU93LW9ETGlpMzNiYkRST2ZIbjhvMDhpcEpURy03VDU4NG16WjZ2bnNrWk5CS3ZidDNoaDFxSDVmV0ZwQUY3OTZjZWExc1pzdmhuSzVFdXdQS0pzcTVOYk9JOGtsS0g5Z3QydG9BM2syV0pWa1V1UHlhMXlPYkM0TS16Rl9XUnNLUkdIQ2RlVVZrNlVJSVNCSVM1V3VNaktxMno?oc=5",
-   "fecha": "2026-11-04",
-   "medio": "carrilbus",
+   "proveedor": "CAF",
+   "titulo": "CAF Wins Signalling And Telecommunications Contract For Railway Line In Mexico - TradingView",
+   "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeDlOT1RYbnEtRGV3REp6NXVUWno1M012RFZVQ2tMTzdjQko5UHludFNLR0ZBeGpFR0d6aF9IbjF3S1RJRGgwWXhOdE8zTklvTDNlZmJsUFFjZ3lUMzV2aWhpRjBnQkMyVE1Md0k1emoxR0IxRnhSU3ZFRjQ5bkN0YThBV3hwRWdHTWhoQzZ5U2ZmYUxCWnFneXdBWVNQV0dpZzRUdENhWXV0QzdIU1FzR0VLZmFVbXZEMnYwNzQtRlRVcV9BMTBQbGt0ZG9lbzIxeGlNLUN1dWg3ZmNrM2xEOTJSQ2xEalBOMkhpUVdHNjBWcW01Y2UxRGlR?oc=5",
+   "fecha": "2026-12-03",
+   "medio": "TradingView",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "CAF",
+   "titulo": "CAF gana contrato de señalización y telecomunicaciones para el tren Irapuato-Guadalajara - EL CEO",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEYyYWFsUU10TnMxcjlLSkVYdnpxUjBjOUxQSDZWa3QtVHBZakxRa3MyXzRqYlFuRHVxWHczZkQxaVhOcnVwTFExMWtKNVlvcGVaeGJITHAxY05pektQeFpPemFEYzNkTWR2aFJYVUo2Q0R3YzM5SEJRVGxjMHR6eGxsQWpKS0d3VjhvTTVFT21STl9QR3BQM1BaOXNuRC1HUnZrQ1Z5ckE?oc=5",
+   "fecha": "2026-12-03",
+   "medio": "EL CEO",
    "origen": "Google News"
   },
   {
@@ -74,22 +82,6 @@ window.RADAR_DATA = {
    "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUnlkeUlNVEVaVTRfR0pRcnJFcFpQR2lnM0JjRkZJbGlLZWpZWWliZGpWbzBOYmMtd1JMQWxoM25RR1ZVY1UxTGFxVlhtT0VaT2draUxxblAtOW5zOXZhVXExV2plSldIX2E2X1NKN2NHRU54Q19rMkR2c2JTS1g5dTZETEZhZkxfUm80VzRfSzBERGFXTUd4VHVYRDBuNF91SnV2QlNwT01uOUpPcl9ibDQ0UC1jOWdPeHk3STBlQnJTNG9rNzdHeXhEdFpTcTlZWldOWDdxdko3TXBoR1o2a1A5aEhvRVFYUmRiZNIBhwJBVV95cUxOMVBIWVdJc3N4VVBDU2p4RS1vbjYxSzE1cDdpWkFoS1pLUko5dzE2aDVRUUE0U3dJTWxzQjRFbVZMT3VYRDZUVkxTcGVVS0FNV3lJTnNhOVQ2T1VJcER0QWxQQUZBMnc0TXhtdXh6bS10b0hiZEllUXRGRFFXS0RsZE8wd0F4RHB1RHJ4NE9IZVZqWlp1VDl5UlI3dUkza21oakVLSGExcDJzR2luTTV1cjBFM0tncnQwYndoenhIQTBKVGNQbTdWSF94bmFldmoxWVZaaENmb21VTWdUbmxENUo4WnUyN3E1TjlkOWNnME80TGFFSTNXdFdmQlVJQUpoSnllS0JQMA?oc=5",
    "fecha": "2026-12-03",
    "medio": "Infobae",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "CAF",
-   "titulo": "CAF gana en México el contrato de señalización del corredor Irapuato-Guadalajara por más de 180 millones - Demócrata",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPODhEc05hVFkwR2p5S3VGLWE2Z1dNNVFQamlNeVgtR1VGbW53eFRXUGF5bUdZb0hJNEd5Mmd4YWdkTmJtZk9zcG1CSnBsdGlJTHlWbTVtMURfc2NqWjBTUkwtOVRkaDFyRWxhRUEyU3lDYkNoRjNWOGdvSURFZVhzejVJY2VISU9tVWQ2S0dvMFNBZDI1OHhiWDRBclMyTmR0c2FTYlc0NlhqSVRLZ3FrMllRSHQtR0N3TjItSWl1dUYzX2Z0X1FKY2ZsQjlGdUg0MXRFRFhBakxqWG_SAdsBQVVfeXFMTzg4RHNOYVRZMEdqeUt1Ri1hNmdXTTVRUGppTXlYLUdVRm1ud3hUV1BheW1HWW9ISTRHeTJneGFnZE5ibWZPc3BtQkpwbHRpSUx5Vm01bTFEX3NjalowU1JMLTlUZGgxckVsYUVBMlN5Q2JDaEYzVjhnb0lERWVYc3o1SWNlSElPbVVkNktHbzBTQWQyNTh4Ylg0QXJTMk5kdHNhU2JXNDZYaklUS2dxazJZUUh0LUdDd04yLUlpdXVGM19mdF9RSmNmbEI5RnVINDF0RURYQWpMalhv?oc=5",
-   "fecha": "2026-12-03",
-   "medio": "Demócrata",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "CAF",
-   "titulo": "Así son los nuevos trenes del Topo en Donostia: de CAF, con 400 plazas y máxima accesibilidad - Noticias de Gipuzkoa",
-   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNnNwY19mS0N3MThSUjJfcEd1bjFKYzVrYmVFQUNueGI0dnM1a0ppS0tLNC1lOTdwbXNIV0NDLU1vNkEwcUZvR3JFamJScU90dzdFX0U3RlhIVE5GX2kxSUJobW5COHBRWGxja1gxZVYtekV0QzA3NjlZZ0ZMbXVZNnVzRkJXSklhY0tGYWJkN2RRakR6QnZpQXpkRWFiellGSnfSAacBQVVfeXFMTklmYkVRZnE4bEVXLUQ5RHRxemplOHZxSFc1UHk1NUI1V2QxeFMtNVdyQ0xRUjBWcnY3SENlMnF6WUlFUTdOaXlybnVHM3NjMUdrWGg2TVBuaERad2hnNEtlWG43WDYxSGYtQXp4M0NjanFYQ2RwdUg0bXoyNG15LTdmT1RnYndaS2FXcVE1dzE1NWN4anFfRFVUcnpSQldfaHFLNmIxQjA?oc=5",
-   "fecha": "2026-11-20",
-   "medio": "Noticias de Gipuzkoa",
    "origen": "Google News"
   },
   {
@@ -158,6 +150,14 @@ window.RADAR_DATA = {
   },
   {
    "proveedor": "Siemens Mobility",
+   "titulo": "La compra de trenes de Renfe se atasca: Hitachi recurre la adjudicación a Siemens ante un tribunal dependiente de Hacienda - 20 Minutos",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdE5JXzdFWU5FNmEzeWRZMXRtb2R0YXhId2dhRDVwYVNyakY5RHBVcDhpZWRIbHVZSVk5S0laQWFNM3dnM3F2VW83Ukp3Tm5ObEI1SzgxdnAxMjJiYXlyTnlsaHhhRTlPNmdkOU5pUDJFeVJ1Z1lHLS1LY0ZXMWhlUlRhV3M2ZlJ2RXpSYlpFX01qcHpYMjFpeVZET0FqMWpPc1VGWDFiZjVCdHNHLThVcXFBdVJabzFYY1hJLVhhUjNZX3hkRG1hWEhXbHJDTDBHaHBOTVhWX2hmbG40d0FTWFpZMEFHVmhh0gHuAUFVX3lxTFBqSEl1NnJzU1FMYkt0SWUtMDJEdzBSWG42MDBBbXJUQTNWUUE5MWxPWU9jbndJeXhfcDhqVHFnVENyT0tReXRLemU2ZlZ4Z0FCTGE5UmlyRXBNMEVsT2hiOGE1SXBZQjJENjZLOFNlQ1VIMGRQbVVrRG5LcHZxWjJydTA2X21PT3hYaDFDMTBEZk5uUmoteDBWM0NDcV9MbGFRQ1pDUnhlUDQwVUFlc1dTMk5YYmd1bkVZNmExRlVTcnVOYW11S0wycnVaQXlmcF84R3FtR2w0ZnlLNXJPekR2ZjNYRnpfT1JMTnVpMXc?oc=5",
+   "fecha": "2026-12-01",
+   "medio": "20 Minutos",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "Siemens Mobility",
    "titulo": "Hitachi Rail impugna el pedido de nuevos trenes AVE que Renfe otorgó a Siemens - El Economista",
    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSTQ1cElXcDNqamQwOWF5NkpQak1va2hRODJ0RmMxejl1MkM1QWgyZWdkZEVhMmkzRERkLVZrY2tyMk00dDliVS1aaG4tSDFaVURkaUZMOGFWTk5HaXVvOUc4N0pPSzc0TEhEeE94a2tlTjJqbmVkOGpCdXMxbkJEM2JlZFgteGVOM09MVU1kTFVSZ3pRb0FOT3hqR2FpaWM5cVN1Vlk4ZlBJdkt1d2lkSE43TFFPRmlZYjl6QWpHVXo1VmNLTkcwb2poTUZsWVF2ZWZ5NHByOUwwYTNfQi1OS2RkNjYycG5zcXJJ0gHWAUFVX3lxTE1EeW5fWTVWR0s2eTNjNW95VEt2VXJwTHU5RHZkYmsyOE5RZjJjaTZlakxVUjFVaFZaOGpWSGF6QmFaYWZ3cDNBOTR6QkZrUzB2VWVDNjkzNVRfZzh5OXlFTHhzeEtqc09kblEwZHo1TFV3enZvTjZDNEZXZGJBVGtWamRTTFhLNlg5cDJ0THA2a0ppWUhKdEluU1QxMFJmLW9wbUVmNTVsRUg2M3h5SDlxRXZrRkZTaElFdE15LVpZRlJZMHlnUWxCSzRLMU44cFctTV8xMWc?oc=5",
    "fecha": "2026-11-27",
@@ -182,18 +182,10 @@ window.RADAR_DATA = {
   },
   {
    "proveedor": "Siemens Mobility",
-   "titulo": "Siemens suministrará 113 trenes de baterías para descarbonizar el transporte ferroviario en Baja Sajonia - Interempresas Media",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYmZiOTJYVlU2N0hudUx0LTR2YWkxTW5vcGlFbjNVNkNwRG5KSElZMEJXV0dqNWZaLXA4aFVfcnNhSkJsdUZyTHZKaW4xelI2SU9aYXVndWJjaG9fVmltMHNIQ19kV3QxQWRIQkRXX2ZmVlhlUnRFazZCQlBJTlJlSHBwSFpVWUMtNjNNbTNGZ1M2cDhBX1RTMTBRQjlzTnB5a0N6MUp2VHVldXdRekh3WWdLTGkxYkpxX0p5aENrc2s0R1RmamJ6alJVNTJITTFka2ZKcVhKNnFrUQ?oc=5",
-   "fecha": "2026-11-04",
-   "medio": "Interempresas Media",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Siemens Mobility",
-   "titulo": "Renfe moderniza su flota con una millonaria compra de trenes Siemens - MasContainer",
-   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUNTbFJKd0NrS1FCZTA3aVRxdFpkTDA0ZGRJSzQ5YUd0LWVsa3VfQ3JSanEtQ1dkTWhTZ3NpcEpKZWwzZmx6TzlJYnhaeGRyZFdDa082VWwwRDloRjNZVk1XTDNiTkFHT0JHcnFCX2Y2b1JCSk9qMUd1SThwUTd2N2dnX0JhRzVrX0dPV3VKMmE?oc=5",
-   "fecha": "2026-11-04",
-   "medio": "MasContainer",
+   "titulo": "Vectron X: la locomotora digital de Siemens con aplicaciones, Smartscreen y funcionamiento similar a CarPlay - Notebookcheck.org",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYW5tbEkxNGhTaUFSMWRjMFg1bzRVZ3A2WnhKWkxNNFg0RlFtSnZHWUV4bXVOVUIzakVraFBwNkpLZkZaZ3RmSi16ckNJVnBDU3c1dHhrcDhFem5IbDlpa3ZLZlVXdEN0N3lWQjF6SFNidVBIZnN5bDJ3VFFZVWlfY2RPRG95T1hTUVdlNWUtSzQwd1lKd3pwaXd5NWRsTEVqaVFTSE9uT053bmNrN29IOG52X2J6UERMSncxZlFFanhFSWlMY0VENXZRdk5wSFpfckFLRm1XUWRONk53akZNME5BTmdqdw?oc=5",
+   "fecha": "2026-11-06",
+   "medio": "Notebookcheck.org",
    "origen": "Google News"
   },
   {
@@ -206,14 +198,6 @@ window.RADAR_DATA = {
   },
   {
    "proveedor": "Stadler",
-   "titulo": "Tren eléctrico Stadler FLIRT inicia operaciones regulares en Lituania - Foro3D",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzNBcEc1MXFTQVd3SFJCT0c3LVFIYTdGenh2cWFYTkF5VURkcWp2N3NqcHFFQ29DblhSZEhaTl96MF9IQ2ExcHctTVI4RnFPY2lhQVVEOHVIajFMUC1QZE1YcGlrbGJRMDJDVVBsSFM4NzdGRWlBamN2SFpTd3RLWDg0cFFyZm95cUpMMV9JYkZoSm50emI1blNLYWw2NF9NQjRyZ0REY0trNDF5?oc=5",
-   "fecha": "2026-11-10",
-   "medio": "Foro3D",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Stadler",
    "titulo": "Vídeo: Kazajistán abre la venta de billetes para los nuevos trenes Stadler - Foro3D",
    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVZXV2FYRzFudS1UTFNyMmdKaE1SOTBEaVh1a3ZVX0FRcTY4c2U2MEVXMEM2Q1BfS1VtUUI3eFh6V2lreHZEYlVjeGxPN0Z4b2lXMzdCZV90THh6MWxRbjNObmx6M0R4Rm9FNUpMajdFdGRTRUJqQkpUaXhZUERObld2Zm15SzhISS00ZmpXd1p0djcyTWQyTzBqM2VtZmtjMFZ6cFVkUkZpb0JhMjNUZjV3?oc=5",
    "fecha": "2026-11-07",
@@ -221,8 +205,8 @@ window.RADAR_DATA = {
    "origen": "Google News"
   }
  ],
- "novedades_desde": "2026-11-03",
- "aviso": "Los proveedores y los enlaces son reales. Se revisan solos una vez al día; la última revisión fue el 3 de diciembre de 2026. Los activos y el Plan de Tecnología son datos de ejemplo, no del Metro.",
+ "novedades_desde": "2026-11-04",
+ "aviso": "Los proveedores y los enlaces son reales. Se revisan solos una vez al día; la última revisión fue el 4 de diciembre de 2026. Los activos y el Plan de Tecnología son datos de ejemplo, no del Metro.",
  "anio_ref": 2026,
  "modos": [
   {
@@ -280,7 +264,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -299,7 +283,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -318,7 +302,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -337,7 +321,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2019-12-10",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -356,7 +340,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -375,7 +359,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2021-06-22",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -394,7 +378,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2014-08-06",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -413,7 +397,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -432,7 +416,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2019-04-01",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "alta",
    "madurez_trl_estimada": null
   },
@@ -451,7 +435,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2022-08-25",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -470,7 +454,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -489,7 +473,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2020-08-13",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -508,7 +492,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -527,7 +511,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2025-11-13",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -546,7 +530,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -565,7 +549,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -584,7 +568,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -603,7 +587,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -622,7 +606,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -641,7 +625,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -660,7 +644,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -679,7 +663,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -698,7 +682,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2025-06-05",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -717,7 +701,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -736,7 +720,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -755,7 +739,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2019-12-16",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -774,7 +758,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2022-08-22",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -793,7 +777,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -812,7 +796,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2023-03-14",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -831,7 +815,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -850,7 +834,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -869,7 +853,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -890,7 +874,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -911,7 +895,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -932,7 +916,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -951,7 +935,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -970,7 +954,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2021-10-22",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -989,7 +973,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -1008,7 +992,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -1027,7 +1011,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -1046,7 +1030,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2026-06-08",
-   "consultada": "2026-12-03",
+   "consultada": "2026-12-04",
    "confianza": "media",
    "madurez_trl_estimada": null
   }
