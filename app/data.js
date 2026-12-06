@@ -1,7 +1,7 @@
 window.RADAR_DATA = {
  "version": "0.2",
  "generado": "2026-10-28",
- "revisado": "2026-12-05",
+ "revisado": "2026-12-06",
  "nombre": "MetroTech",
  "novedades": [
   {
@@ -86,14 +86,6 @@ window.RADAR_DATA = {
   },
   {
    "proveedor": "Doppelmayr",
-   "titulo": "Doppelmayr Panamá Corp. es recomendada para construir el Teleférico de Panamá y San Miguelito - www.metrolibre.com",
-   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYU4tYmNoSkp3d1FtcEQzWlFJVkV1VThOa2l3SFpncWNobzVWVGN6UTRGVFJSZ1laRmxaaGNOVTNkTUc5S3loVmdkbmctRjNrV0prdmpwaExoei1FaGxyRnpXRTg2U1NzRGhzbHFYZHY2RVNRQ2dWN2dVMjA2WGVzaFdGQ3BlaDVCaWEzaEJWZlFqdXhnay15VlQwNjh5SWF0eDg1Mno5alBWTXBEUjFTajhseE8tRk5pOWNXR3ZlS0ZFSjNrZzdBOWVHd1RpdFVScHFreHVn?oc=5",
-   "fecha": "2026-11-21",
-   "medio": "www.metrolibre.com",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Doppelmayr",
    "titulo": "El modelo Doppelmayr: la empresa que construyó el teleférico de Huechuraba ahora planea otro en Alto Hospicio - Ex-ante",
    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41THBzTWlqNnl6UHAtbkdsaWFPZ2JHYWZGcTNMb0QzbGRlX2M2XzRCaHp6QjlGUkw4bUVPVDFkWVItOWpFRkd1VXpJS0xpdnE3ZlFWN1J5RE5FX2Y4bFJlRnlGc2NNS0ktUXNFS0hnMGR3UTFEbjgw?oc=5",
    "fecha": "2026-11-13",
@@ -166,14 +158,6 @@ window.RADAR_DATA = {
   },
   {
    "proveedor": "Siemens Mobility",
-   "titulo": "España: Renfe compra a Siemens 30 nuevos trenes de alta velocidad - enelSubte",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUFhIZnotcE9wVGs5b0JVUGhPMGRjdnR4Um00N0xMM3UzQ1lPczlKUnZHQWhfRDVHbndjRHV5R0dTQTg5TmpUX0x3UlRJUklkdElKU0lDUy1CbzQ3UWRjV2RuX2QtYWZUUHE0cFJ3d0lUOGpLN2dOcndLSFpiRU9MeUhsSDJjNHprVTNKazhnWHNkRVk5RjZwOXBxTTk?oc=5",
-   "fecha": "2026-11-27",
-   "medio": "enelSubte",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Siemens Mobility",
    "titulo": "Sacyr y CAF fichan a Sener y Siemens para el Metro de Bogotá - Expansión",
    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWNYeGkwSmYxazZuak1JaHM4OWUyb1BDTkJjbk84SFZDNm11anhIV05UdUVKN0lscm56ZnpKTk1HajJyWk1HN0VfOTFlYWdyZEVpWk0xLVZQLWRUVXRNODdLdXBCWWY3WEZ0MDhwQjBTUFlVZXZnWG0taFcxTng3Rkp0bzR6bXJWSG5jN1dXSDRfRURkSWVYaEt1Qy1keDh5LWNtVnhkQW9ZR3Fya003d3M1ZUZ4MkNf0gG4AUFVX3lxTE1hRmZhZkx0MURJLTB5VzNBSHFWLTh4cFNETmd5NkpEU2dvOS1sVlNfOGFVZEVDMGFxeVpyY0ZDbnM3SkdVZmFvNEtxTlRldUZlM1BsSEVRcUpKek5WcjJUd0hzVFlZVnpvRTV3a0ZTYVcwM0dzLWRCVE1paGpEdFdqWTkzdHFrdmtTdVo4QlV1dzN5UzB5Z0lLSXI4NXkxb1ZVcktSOEZNRGwxemlFejItTm0zYnMtRW8?oc=5",
    "fecha": "2026-11-09",
@@ -197,8 +181,8 @@ window.RADAR_DATA = {
    "origen": "Google News"
   }
  ],
- "novedades_desde": "2026-11-05",
- "aviso": "Los proveedores y los enlaces son reales. Se revisan solos una vez al día; la última revisión fue el 5 de diciembre de 2026. Los activos y el Plan de Tecnología son datos de ejemplo, no del Metro.",
+ "novedades_desde": "2026-11-06",
+ "aviso": "Los proveedores y los enlaces son reales. Se revisan solos una vez al día; la última revisión fue el 6 de diciembre de 2026. Los activos y el Plan de Tecnología son datos de ejemplo, no del Metro.",
  "anio_ref": 2026,
  "modos": [
   {
@@ -256,7 +240,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -275,7 +259,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -294,7 +278,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -313,7 +297,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2019-12-10",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -332,7 +316,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -351,7 +335,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2021-06-22",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -370,7 +354,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2014-08-06",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -389,7 +373,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -408,7 +392,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2019-04-01",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "alta",
    "madurez_trl_estimada": null
   },
@@ -427,7 +411,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2022-08-25",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -446,7 +430,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -465,7 +449,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2020-08-13",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -484,7 +468,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -503,7 +487,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2025-11-13",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -522,7 +506,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -541,7 +525,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -560,7 +544,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -579,7 +563,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -598,7 +582,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -617,7 +601,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -636,7 +620,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -655,7 +639,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -674,7 +658,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2025-06-05",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -693,7 +677,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -712,7 +696,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -731,7 +715,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2019-12-16",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -750,7 +734,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2022-08-22",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -769,7 +753,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -788,7 +772,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2023-03-14",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -807,7 +791,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -826,7 +810,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -845,7 +829,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -866,7 +850,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -887,7 +871,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -908,7 +892,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -927,7 +911,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -946,7 +930,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2021-10-22",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -965,7 +949,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -984,7 +968,7 @@ window.RADAR_DATA = {
    "abre": false,
    "nombra": false,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "baja",
    "madurez_trl_estimada": null
   },
@@ -1003,7 +987,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": null,
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   },
@@ -1022,7 +1006,7 @@ window.RADAR_DATA = {
    "abre": true,
    "nombra": true,
    "fecha_dato": "2026-06-08",
-   "consultada": "2026-12-05",
+   "consultada": "2026-12-06",
    "confianza": "media",
    "madurez_trl_estimada": null
   }
