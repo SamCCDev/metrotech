@@ -1,6 +1,6 @@
 {
- "revisado": "2026-12-06",
- "desde": "2026-11-06",
+ "revisado": "2026-12-08",
+ "desde": "2026-11-08",
  "origenes": {
   "ABB": [
    "Google News"
@@ -63,6 +63,38 @@
  "novedades": [
   {
    "proveedor": "Alstom",
+   "titulo": "Alstom inicia fabricación de trenes de pasajeros para fortalecer conectividad en el centro y norte del país - La Jornada",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORXFQaTFHa3BENHNheDBFcjBLUl9GZVB0SVh1TkctcWlSU09za2p4NnBiNHE4UUh5RVhsUFBRWHJweTNGSmlOdTNkZWppZldPNFA1LUhnOGFMWGluZTVidzMzcHZQQnlhS1o4MjNDVEFpMVJKMm9fRU8wV0dfSGVLcXVtUmJ2Y2dwTlZrUmlPVkFtcUs2SUtrYVFfcnhKM2RXNVMxNGwwWnZXT3dmNkQ4Q1Y1RG1VdEFoSGx2dlp4Sm5OTURhTGQ2M0hROU9pSC1GR0Y4T3RfLWRVbW1ScTI5R29GMjl0WEdlNUNwaUNIUWN2cy1N?oc=5",
+   "fecha": "2026-12-07",
+   "medio": "La Jornada",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "Alstom",
+   "titulo": "Inicia Alstom producción de Trenes del Norte - El Norte",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTU1JQm9YTUZpU3c2MTJrQzJuYU5qaVZxcjV6VVdiOEpkMnJLck55RThzbkRZcXlqSVZxQnltUVFvTjNpZ2dUX1NKd2Nyek1TZHcwOVhBZ0dZOXA5U3phYjNNNmlEMWtPeW90d0tPQVpXanpJSG9LY0Fpa0dxeFJzNGtqbXBfUUlYV0Zwd2pnVVRzbllsNVdmdkZreElibDRDc1VGNkl6RENDN3ZDaWxhb1lIamU0aVhYRzV5QW0zOUVPQVhSa2ZhZXhCczV0VDZzRF9MNzZnRjNZaEVlX0Vzag?oc=5",
+   "fecha": "2026-12-07",
+   "medio": "El Norte",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "Alstom",
+   "titulo": "Inicia Alstom producción de Trenes del Norte - Reforma",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0Z1WXRSbFRhanRyZElzaGdwUGhxY2Jnc3RsRUdCMEtvR3JLMUhIV0cwOWRNNlFoVlpLYl9wY25Lcm1KaElMbDJtQXNhbDZETkZ4a3ZJS2FCM3A0VGVWcU1iRll2MUNfUUtlN1NfNHE3RTcyaDN6ajZuMEZObUJNWDc1RXQ?oc=5",
+   "fecha": "2026-12-07",
+   "medio": "Reforma",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "Alstom",
+   "titulo": "Alstom inicia fabricación de 47 trenes para nuevos corredores de pasajeros en México - T21",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWEl3a1hPMHBuelM1ZFpXYjV5c0hHSWo2V2MtY3FPMXJyS1BhdHkzR291cVJHTExBTlE3UjVybXZiM0dXV0tHMG1CT0RuN09hNVhKUlFOM1ZpZ3JvNnhOc3ZER2VlX0ZiS1RVXy1EV0lwaDlabm9XdkhhVWViRXdyWWhHUVI5ZUI4VFhsaWwwaXBWT2tCUXFZYWc4Z2tITDlaM0RhdFVMSQ?oc=5",
+   "fecha": "2026-12-07",
+   "medio": "T21",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "Alstom",
    "titulo": "Alstom retrasa a 2028 la entrega de los 34 trenes del Expresskreuz Bremen-Niedersachsen - Foro3D",
    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbWhPMy1MNjJpYjBqS3QyeldXMlpPSl94dnlIOFJoRnRiMzYxbkJHOFNfT1ZvWkJzQ1lfU295YWxsSkJkbkJtbkpMSWdoTEVsLTQ2T2luWHNKMlY4RV9fYjQ2dXJJS3R2ZDdNbEpQYVBGTV9DMkEzUmNWd2tKV3pjdzcxTjFiNWdkTU92T0Rzak9ycUxJVndIVnBGUmd5VlBQc3hTbzE1X2tDUnFCVlE?oc=5",
    "fecha": "2026-12-05",
@@ -70,75 +102,43 @@
    "origen": "Google News"
   },
   {
-   "proveedor": "Alstom",
-   "titulo": "Alstom To Continue Extension Of Line 15 Of São Paulo Metro In Brazil - TradingView",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVGd5aUxZNHVacUkzM0EwUmVmQTkxSDhkeUxRX3JJVmRVeWtOV2tfLUFzVHM0RmFsR0ZwTFVTemhKQXkzczNMZUxVRk0xdWU5X2RqdDkyVUhfc0Y2ZmNnNTZWbDdFOEdYTDF1dWs5eVlkcXJvZHdhbUZYT2xfbWcyMFB3d0RobEd0T2dGSk9tOEp2TWlua1ZMUDlReVVLZWs1WWR4eWdqZE82WGd3aUdQNTdqdTFYWnQ4VEhLY25QUDFhblluM3lIRkJxelNlWWR1WXlz?oc=5",
-   "fecha": "2026-12-03",
-   "medio": "TradingView",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Alstom",
-   "titulo": "Alstom simplifica estructura en España y absorbe una filial en pleno desbloqueo del pedido de trenes de Renfe para Rodalies - El Español",
-   "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZ0JjX01JOWxxSXh1S2ZKNGlnLUpaV1c5S0Q0ZUVSc3pvT1U4UnBnQThoenZJaWRDR1NvM0FBWVRfajJpMWpNTnR4T09Wd09zNlFHTmp3V2JHSnRfbHhnTEsxSWF6QmpFQWN6R2RGNmczd21iTDV1TTg2SWZWeVNudFJucmN2WVNFSXNidXJSbHA2cjJHNWtaOFhjMWdvS1lQbF9aUVNVa3QxRl9ocXVqNkZiQ1NVSmVub1VXd2FJZlBjckRVay1QN09LX1B6T0trb0syYm9PTlBtR2RFdmwyMkZaSUs1TV9qdnYzUlZ5a0FZaGRGZlFqS1Azd1pGMEZWX0tiS1BfOEtCVUlhYWJDakRBONIBmAJBVV95cUxQRkVORUx4enQ4TGttaE55c1NrT0FEcUJNVkxfRE5RNzl1ZWYwSUVkN2tlcnhjNHFFM0x2OUlFb3Jkc2NZRndnVEQ4MGo3dEs5QkxrOHBGRXdCYzh0T3JaOU1VTk9YZERsSUx3bjBsQnFjTkxsYW9odWhObWlYQ2Y1QkF0Umc3eGx5M0kxUnVlWjNneGt6RnA1RG95b2VpNDR4M0hYaWpnMkFQZDZHb2FxTUdNYTVuemdfZDNDRkRpUjZtaTE0c2RrY1hxWGR4dG5SX2JsQTFfd0NZeGtlYjNOYk9aRjRKV2htOW1ISm1KUjhqN0dHejlrM1pWcFhoUFA1Y3VQUk5Yb0ZxRDdUSkxtUk5RTm13WTFI?oc=5",
-   "fecha": "2026-11-30",
-   "medio": "El Español",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Alstom",
-   "titulo": "Alstom logra la autorización de Europa para sus nuevos trenes de Renfe - El Economista",
-   "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWk45R2YxTzQ1bkNKUE5fRTh0d2NRWWJTbHk2RDNrOHhDek8tYzY3anktSXdVaHIwMGZoY2x1RXZrNVp1Rk1nb2VUMlA2cW1zSHZtU05zREVQVVdTX1VRb0xiUFl4V1dCMEt5UUlqSEVkWHlvcWVxWGc5MFdERm5PSVRjVG1uc0ZSSXg0eEhxRzd3OTdJY1Y4UXNldXJzV0ZCbktEMVRGaUdZbnRSYXRjeC15bndZaTVpT2JNNm9SS2ZDM1hUTDBKYVZ4YmVRV0IwZzB2aHhvS2d2S2Y3dkpwVzYtLWlwVnNrR1FDYzlQelpBX3h6MWVfc2ZOWEhmYXPSAeoBQVVfeXFMUHBZczY3VmVvcUEtMDhaSzVpNE1BVGI0Z3F5WWdqbWRTUGtyWkQxS1BFSWpDYzBsejQzMm1oUjRQaWQ3UHM4TkN3RXNfR3FVTEptZVlpQ25DUWlLemZ1ZFZ3b3JmdWFBYkpzbEE1VUNDdmZWemoxaGY4Q090TVloLUtCX0VUOG9SMlc1STlNakkxWHVIdHVfa3Q5dlZVY0NoRkMwdEx2QTZ6N2VkZFpwZUI3Y1R6Wkp1cTJFV085Q0FPdzgzdW5fYWFXX3ItblZBNWphanBNY2xSUUhjZVdOVXhQdnlCVGY5Qk93?oc=5",
-   "fecha": "2026-11-25",
-   "medio": "El Economista",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Alstom",
-   "titulo": "Los nuevos trenes de Alstom para Rodalies logran al fin su homologación - El Periódico",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaUpqS19FU0ozbndmalNfcWFLaGJhY1dsX1lPbUYxREJRMkgtZGlzLVRzX25OV3JHeXdMbHEwdmJDVUxCeFZmVGMxczZjeDRNSnV0SXVjUlJhSFhtTFpvNTRvWV9CRFNmNUlSdXl2UmwtTHFweWVKdTZsUWZlM3FqX0FCaFpOZDhPaEJCZVFydmctQWtXZ25kY2pjRm04Z2JKU3BrVThzX1FaUWtnVEhj0gGvAUFVX3lxTFB5aXFBTTRlcGdnQ0VGazU4YWFRZjVvc3B2Yl9IeHptcUFlTGdBSzdxMFFrWnNtUWt6dWtOMG8zZV80WWMtUld6elVjOGJFWjluQy1SUzBLNnhXYnpJSUpWT1FVWGF4U01zWDBtQ3gwanpQVXdXWkxqSTNNOG85U2p3TXFMenRnZnM3anIzYWljTHJ0UzdlZlFoX1YzWDg3bVZEaV9uWE5zWVRLS0R6SHc?oc=5",
-   "fecha": "2026-11-25",
-   "medio": "El Periódico",
+   "proveedor": "CAF",
+   "titulo": "De los contratos a los trenes en movimiento: un viaje por la Línea 6 del Metro de São Paulo - CAF -banco de desarrollo de América Latina",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVTkxb2dndllzTHdMWXN2b2g5WGFURFdJRk1PYTRVRVAyWUJFaXZHckJ3VWJhc3pOTTk2QkV6QVZSRFF3ZC1IN1M1VzZxZXFjZENLVWt0azhQaFpPSU1HSmIzeTdIdTAxTDg5RlJ6Mmc4WGEtZXNLb3M2U2EwY2ZoWThoRUp4NGFDa1NIYVdHWVl1OTQwOTlaT1I5bFl1V2pXRGJFWjhkaW1TenRJMmk5N2FDSzlhbmRpdXd4Wkc0bk02Zw?oc=5",
+   "fecha": "2026-12-07",
+   "medio": "CAF -banco de desarrollo de América Latina",
    "origen": "Google News"
   },
   {
    "proveedor": "CAF",
-   "titulo": "CAF Wins Signalling And Telecommunications Contract For Railway Line In Mexico - TradingView",
-   "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeDlOT1RYbnEtRGV3REp6NXVUWno1M012RFZVQ2tMTzdjQko5UHludFNLR0ZBeGpFR0d6aF9IbjF3S1RJRGgwWXhOdE8zTklvTDNlZmJsUFFjZ3lUMzV2aWhpRjBnQkMyVE1Md0k1emoxR0IxRnhSU3ZFRjQ5bkN0YThBV3hwRWdHTWhoQzZ5U2ZmYUxCWnFneXdBWVNQV0dpZzRUdENhWXV0QzdIU1FzR0VLZmFVbXZEMnYwNzQtRlRVcV9BMTBQbGt0ZG9lbzIxeGlNLUN1dWg3ZmNrM2xEOTJSQ2xEalBOMkhpUVdHNjBWcW01Y2UxRGlR?oc=5",
-   "fecha": "2026-12-03",
-   "medio": "TradingView",
+   "titulo": "CAF y Sener suman fuerzas para llevarse el mayor contrato ferroviario de la historia de América Latina - Crónica Vasca",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdUMxQUF1U2RXazJIay1jZVQ2dFVYMGl4WU9tMWctTVJmUWxBR0RxZWpTSnI4dktZYl9QSmdSV1dWRE1tbnBkTTRXMmEwZmZpTDdCd0hWWi1qd3dydlNOMkFzMDBvam1TLTk3LUZyaHQxd0dZcjlUQ1ZmVVpDVms2RkFEYW9VWmZWNjJZNjJaMWs2Vk0zRC1RcEYxNmpEWU5Bd29KQk03RExEd0pCbHRnVVp6bEN4Q0owQV9rMWtrbUk3ZHhvLW9z0gHMAUFVX3lxTE82QUJrQk90d1dnbHF3aU0zbjJHb2hpdFhiYmR4U3BLZU5jdWRoR285NTMyTnVtVXg2bUQzZk5MVGlqQk1tNVl1MGtnbS1YQ2tZd0ppaXVUUmlTVlAxZzlHZV8tcHBQbzFjX0FBS0MzV0tiUHN5d0pxNWFjcFJRTklXYjlRS3VuVE1JVng4Sl9VN19mZGJadG5nTTRNLVYwd0xfZm1wVE9qcENJMXZnRkxqWV9zdmRYU1JiWWQ4bnJUNHhOUTFYbUFlWkR6Yg?oc=5",
+   "fecha": "2026-12-07",
+   "medio": "Crónica Vasca",
    "origen": "Google News"
   },
   {
    "proveedor": "CAF",
-   "titulo": "CAF gana contrato de señalización y telecomunicaciones para el tren Irapuato-Guadalajara - EL CEO",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEYyYWFsUU10TnMxcjlLSkVYdnpxUjBjOUxQSDZWa3QtVHBZakxRa3MyXzRqYlFuRHVxWHczZkQxaVhOcnVwTFExMWtKNVlvcGVaeGJITHAxY05pektQeFpPemFEYzNkTWR2aFJYVUo2Q0R3YzM5SEJRVGxjMHR6eGxsQWpKS0d3VjhvTTVFT21STl9QR3BQM1BaOXNuRC1HUnZrQ1Z5ckE?oc=5",
-   "fecha": "2026-12-03",
-   "medio": "EL CEO",
+   "titulo": "CAF gana proyecto de señalización y telecomunicaciones del tren Irapuato-Guadalajara - T21",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQklodFA5ekhxZk9wVVZ3bkNkUUsyY0ExZjJaZDUzdzJkcUNGejZKSUJ3bzNRa2tpSGV2UTV6alhDVV9jalROOXZiUkpPR1ltYWdad2FhakxXNmtLNmNXX2M4T2Z1RXFaR1h5QjdvcURuTlNoRExnUXA3ckJZUWhtb1pqZUxLcXVnYVNTMU04LW4wUUN5Y2k5N2NrMjBsdDRUSlZnS2xqNA?oc=5",
+   "fecha": "2026-12-07",
+   "medio": "T21",
    "origen": "Google News"
   },
   {
    "proveedor": "CAF",
-   "titulo": "CAF se adjudica en México la señalización ferroviaria por más de 180 millones - América Económica",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQjJmYS1vMnR1RTd5OWVFWDU1TkhtRDVhVDVoUmFiRTV2Z1dNc3R6RHAwNC1SRlBsWTRlQUpVVTZpd1ZKLUtUN0ZkLWxiV1d2V3FWUXduQUZEUXExcEpnYkZvVDlhdFk2NU1JanRiVHh4Nzl6X1BiSktyNEV3SEl1UkZLckZEUEFWX0hVR3Z6ZHZOaVdwUWpKVzZrUUROVDAyMThOX2Q5Y2pUMk5HVU5jWnktRjNEZm9hX1hDUm9ZckFqY2trRUNB0gHMAUFVX3lxTE1uTy15TFZsWEEzNkIwamZpNzA2NW1YdzRhVng5Vy1NSkd3Z1R1TGR2SDlRTEExdW5rRWxqRTh0V0QydmZSbnc3VURjMWN1OURzcVB1WExOVlJIZ0NLbU5pM3JFWHc1emZ5X1VSRU5WaWhBeWRoRzRXWDZhRkhVbWlCd0J2QmJ1VmI4MjdWMVZLYjItZjBYeG8yRDFWU1ZWRzU5dGo5cGJUZDZUcWo4bHF4aUlDNFRWX01TQ2d5Z0d1d0dMcUxjUTRDVUxXOQ?oc=5",
-   "fecha": "2026-12-03",
-   "medio": "América Económica",
+   "titulo": "Gana CAF contrato millonario para sistemas de control del tren Irapuato-Guadalajara - 24-horas",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbDQ0V3U5Yi1lV2tGem1MUmNLY3dTMGdsbHlHU0RMdWN2RU9OOEFwYk44YXRpT2ZfUzcxN0tuakplZlVJYU9BVVdvdnU0M2pfOUQwRng5SFhOem5IQkJyRnM4QkhpR3RLVjhoNTVwX3lVV2JoRldSZl9ueFNDWWtPVF83OEFqaF9GQkNWTjN1Um95NVdjcTB3NDRwNVpDRzVZMlFsdmVubnF1RWV4Z25DOE14bw?oc=5",
+   "fecha": "2026-12-07",
+   "medio": "24-horas",
    "origen": "Google News"
   },
   {
    "proveedor": "CAF",
-   "titulo": "CAF se adjudica en México el proyecto de señalización de la línea Irapuato-Guadalajara por 180 millones - Infobae",
-   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUnlkeUlNVEVaVTRfR0pRcnJFcFpQR2lnM0JjRkZJbGlLZWpZWWliZGpWbzBOYmMtd1JMQWxoM25RR1ZVY1UxTGFxVlhtT0VaT2draUxxblAtOW5zOXZhVXExV2plSldIX2E2X1NKN2NHRU54Q19rMkR2c2JTS1g5dTZETEZhZkxfUm80VzRfSzBERGFXTUd4VHVYRDBuNF91SnV2QlNwT01uOUpPcl9ibDQ0UC1jOWdPeHk3STBlQnJTNG9rNzdHeXhEdFpTcTlZWldOWDdxdko3TXBoR1o2a1A5aEhvRVFYUmRiZNIBhwJBVV95cUxOMVBIWVdJc3N4VVBDU2p4RS1vbjYxSzE1cDdpWkFoS1pLUko5dzE2aDVRUUE0U3dJTWxzQjRFbVZMT3VYRDZUVkxTcGVVS0FNV3lJTnNhOVQ2T1VJcER0QWxQQUZBMnc0TXhtdXh6bS10b0hiZEllUXRGRFFXS0RsZE8wd0F4RHB1RHJ4NE9IZVZqWlp1VDl5UlI3dUkza21oakVLSGExcDJzR2luTTV1cjBFM0tncnQwYndoenhIQTBKVGNQbTdWSF94bmFldmoxWVZaaENmb21VTWdUbmxENUo4WnUyN3E1TjlkOWNnME80TGFFSTNXdFdmQlVJQUpoSnllS0JQMA?oc=5",
-   "fecha": "2026-12-03",
-   "medio": "Infobae",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "CAF",
-   "titulo": "CAF se adjudica la señalización de un nuevo corredor ferroviario en México - Radio Intereconomía",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYnpheW9HYTJtaUNvaE5TeGR4UFBoUXVTcnFoOFk0WURCVHk1bkhhblcxZzAydUc3SE1mT0VEQ1ItSzd2Mk9zZzM4Uk9FRElpenlqWmtva3hhdHRkR1lab0pTcGt6cUd5RVRMenNHUFFfWHJ5LU9ZM0tOR0tjS3JoRFl0azNKQjkyNlpUdkF6ZTA4Rm5qVTEydTdlX3VpTmlFaDlNVFoyMTlqcWtOcERSWGEtNXQtNF9nWkoteER4cDdnM3EzOFNwUWtzZ0vSAdIBQVVfeXFMUEpvTUhpa1dDZGtNd0JEYVpwS3Myb3g0aGM3Q2Z4Uk1DdGRHaUR2NkhhajlCWkRhTnZTenVSQk96UHBzaDlqcDl3N202NnhkRGd3TWZvUVBldnRBUzljYkJCS3NoYjA3ZFBkU2ZGVTIycVZZMlRGZlFPXzBCLVBTT2Jib0JVcjc4UE9rLTJONjE5TmFZdmlWdjA4LWZ5NW5GSWZUT3U2eTU1ZndrOWdWN0FhRWR1anRIeERLV1Z4WnFqRE5WQnFXOUZWemdQaUtCRkVR?oc=5",
-   "fecha": "2026-12-03",
-   "medio": "Radio Intereconomía",
+   "titulo": "Española CAF gana contrato récord por 180 MD€ en tren Irapuato-Guadalajara - Info Transportes",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3hvZHlHN3lqQW9Ody1OdGFmQmR5NnhKZ0tMcFZ2Mmh6Rm9KNWs5WHdDLUI0LUtFYkVpcFZKOE9TeEY4NTRFMGJnWDNJcXcxWG5EcGo5OHBPN3pESHZyeG40S0loX09Vd2pKUVREN1EyTzNadkg5emNfd0R5RGlaZW8yemJqbDFocmtrZTZPcG9tM2RJLV9GRXNWdWRFZTNFb1BGQV8tM2Mxel9TTGRZY2dDVUQ?oc=5",
+   "fecha": "2026-12-07",
+   "medio": "Info Transportes",
    "origen": "Google News"
   },
   {
@@ -215,6 +215,14 @@
   },
   {
    "proveedor": "Siemens Mobility",
+   "titulo": "España: Renfe compra a Siemens 30 nuevos trenes de alta velocidad - enelSubte",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUFhIZnotcE9wVGs5b0JVUGhPMGRjdnR4Um00N0xMM3UzQ1lPczlKUnZHQWhfRDVHbndjRHV5R0dTQTg5TmpUX0x3UlRJUklkdElKU0lDUy1CbzQ3UWRjV2RuX2QtYWZUUHE0cFJ3d0lUOGpLN2dOcndLSFpiRU9MeUhsSDJjNHprVTNKazhnWHNkRVk5RjZwOXBxTTk?oc=5",
+   "fecha": "2026-11-27",
+   "medio": "enelSubte",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "Siemens Mobility",
    "titulo": "Sacyr y CAF fichan a Sener y Siemens para el Metro de Bogotá - Expansión",
    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWNYeGkwSmYxazZuak1JaHM4OWUyb1BDTkJjbk84SFZDNm11anhIV05UdUVKN0lscm56ZnpKTk1HajJyWk1HN0VfOTFlYWdyZEVpWk0xLVZQLWRUVXRNODdLdXBCWWY3WEZ0MDhwQjBTUFlVZXZnWG0taFcxTng3Rkp0bzR6bXJWSG5jN1dXSDRfRURkSWVYaEt1Qy1keDh5LWNtVnhkQW9ZR3Fya003d3M1ZUZ4MkNf0gG4AUFVX3lxTE1hRmZhZkx0MURJLTB5VzNBSHFWLTh4cFNETmd5NkpEU2dvOS1sVlNfOGFVZEVDMGFxeVpyY0ZDbnM3SkdVZmFvNEtxTlRldUZlM1BsSEVRcUpKek5WcjJUd0hzVFlZVnpvRTV3a0ZTYVcwM0dzLWRCVE1paGpEdFdqWTkzdHFrdmtTdVo4QlV1dzN5UzB5Z0lLSXI4NXkxb1ZVcktSOEZNRGwxemlFejItTm0zYnMtRW8?oc=5",
    "fecha": "2026-11-09",
@@ -227,14 +235,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNU3lsMlFOZlNpY2h0bDdIaDdSMmpETnZ3anFtX0tKZzE1WDA1b0NkUVVkQkdsQ1VsT1B4V2ZtUFVaSThtN3BLYk8zeDBWYnJpalZaZFdHc0pUUnROSnFpeFk1dmwxQ2RqZGl6Um5YcnBIb2FkV3gzb0lzb0VOaWlaRTZOSGItVU5pd2I1OXcxNE45R20tQ1k5WU5NTXJKNHkzekIxcXAxTHFNV2hrZE5QOFA4enZyMF9GUFFQV0lvRi1SSklENkg0ZXo4MU9KaGVnUWF0b0dvRWluVk1WckpCMTdLRlVTOW5PZkFNTjZINTloalY5RUxHWWpDUjJ2QzhYbU04RnNhbWI1ekNON3FPLXFlVGxnMzcxVy1yTG1zRXMyY3VqWGFyQVpnVUYzOTRSMkx1Q3NMMUVkbUVXTE5hR2E0WTZTTkdhNFRZTVAxU3QxbzYzVW4yV0dPcHBLQQ?oc=5",
    "fecha": "2026-11-12",
    "medio": "Radiomundo En Perspectiva",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Stadler",
-   "titulo": "Vídeo: Kazajistán abre la venta de billetes para los nuevos trenes Stadler - Foro3D",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVZXV2FYRzFudS1UTFNyMmdKaE1SOTBEaVh1a3ZVX0FRcTY4c2U2MEVXMEM2Q1BfS1VtUUI3eFh6V2lreHZEYlVjeGxPN0Z4b2lXMzdCZV90THh6MWxRbjNObmx6M0R4Rm9FNUpMajdFdGRTRUJqQkpUaXhZUERObld2Zm15SzhISS00ZmpXd1p0djcyTWQyTzBqM2VtZmtjMFZ6cFVkUkZpb0JhMjNUZjV3?oc=5",
-   "fecha": "2026-11-07",
-   "medio": "Foro3D",
    "origen": "Google News"
   }
  ]
