@@ -1,7 +1,7 @@
 {
  "fecha": "2026-12-16",
- "hora_utc": "04:59",
- "segundos": 303,
+ "hora_utc": "20:10",
+ "segundos": 293,
  "fichas": 41,
  "abren": 34,
  "nombran_el_producto": 33,
@@ -16,7 +16,7 @@
   "sc-tram-thales"
  ],
  "proveedores": 18,
- "novedades": 30,
+ "novedades": 31,
  "proveedores_con_rss_propio": [
   "Clever Devices",
   "Kempower",
