@@ -1,6 +1,6 @@
 {
- "revisado": "2026-12-16",
- "desde": "2026-11-16",
+ "revisado": "2026-12-17",
+ "desde": "2026-11-17",
  "origenes": {
   "ABB": [
    "Google News"
@@ -63,6 +63,14 @@
  "novedades": [
   {
    "proveedor": "Alstom",
+   "titulo": "Alstom Transporte mantendrá la señalización de las líneas 1 y 6 - boletinbien.com",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOGtXTG5DNUc5MnBYZ2p1WVFWb0lYb0w2VTZ3bm5oelZYWjc1b243dk51eU5rSUpqUHdtZ0lnU0RJbm5LYXhCNTJmLVEwTFJXUnZSWDdYcTRURE05N0ppTmk2ampFclZSQnhLUDlnUkxnM3FnSkV6M2g0NlYxSExYM01mYjg2MzdJaUNUS3o2UjFjSmJEbHhYQ2dIV18xcDJBajBTLTBONG5Yb1dvLU1FSWp4T0JRRFlvc0ow?oc=5",
+   "fecha": "2026-12-17",
+   "medio": "boletinbien.com",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "Alstom",
    "titulo": "Alstom inicia las pruebas dinámicas de su nuevo tren de alta velocidad Avelia Stream para Italo - El Economista",
    "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNOC1DZkZTck5fVTkyTHFZd2V4Q1VMTGQtM0RPSUxiT1MtcHZPS0N1NGloSVZuVUdiQ3dCV1dJQ1VTVnVlMmhPOWJrRWxmaV9OSUxzUEpyaWxFS1JITW1hSkxpOFhoYURFVmZyYlNuTkU4SDFhVkpTbXJKNmpaRkctNG1sanNmWmtxa1l5cWN6ajZLbXo5STJWb29pQk9QOHFMZFZ5TmxicmVzQjRLLTdad0JCU0VNVlFvZXBUN1pBTWFFNzZoc2lOZV9xWUZqZC1ILU1ubmxQOEVKQVlzR09yaUhZdFNfWlo2dHY3UktPQW84b0psZWprdHpCeFIzSDBpWVHSAewBQVVfeXFMTXY4aG5ndHdib3V2UlZzTEdSak83OUthWWJNbUdqSDZXVlVzc0p0cXMyamw5ZzNqY29yUzFCTkpoczhZMGZJci1PUFdqMHA4OW9IanprZ2ZWYkE0SmE2ZFR4blFrWVBSaEpuTlVZSUl0ek9RNWNtbk1kVmFKcnJpUW1qWGtBcGFRS2R4VHdMZXZscEc4elBzWUVPNGwyT3ExQXFQTENGQm9WOW5EbzJwS3p1blRjaDhKY1VvX0JiZnAzQkpUWXlWT3hMa3hpQzF5a2k2RV9nQThBaUxTRHZtaTduWUxBSjU5aTRfTUg?oc=5",
    "fecha": "2026-12-16",
@@ -71,10 +79,10 @@
   },
   {
    "proveedor": "Alstom",
-   "titulo": "Alstom, la RATP e Ile-de-France Mobilités completan la transición total de la línea 7 bis al metro MF19 - MarketScreener España",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHdVSEEyWUhpT285VnV6WUxLcVo5M1F0YnlHMHR0SlBGMmotR1MzcElpWHZZSUtSamlyOEJ4MWpyY3psZ2N4aEJDWms3UVRmc3BRNVFJNlBiVWRYWGpDN2lzNHVtUEtqU2NXZDNpZ1Iydzdhck5nem5TdDNLT3Z1R2J4SFI3ZnVZRjR5STlOaFBxLWVkQUplM1E5a3hfUThkQ05EUEZVUm5LblZjZ2hvcms4LVFDdm9OV2NnYU1LUkY4YXZIWGhLNXh0N3d6ZXBicEF2YUsyc0p2T0wwVzZ0Z1JlZVdxckY0Sksw?oc=5",
-   "fecha": "2026-12-14",
-   "medio": "MarketScreener España",
+   "titulo": "Alstom inicia la producción de 47 trenes de pasajeros en Hidalgo - Vanguardia Industrial",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb1dJUmE3S3BCbzdtcXdOY19KSEwyeUxzcVlJQ3o5QnAzWWUxSGVxTEg4TkFuS3BUaDZra0pDWFptY01lV0sza0FFcXVreHI2cjJ5TWdWR1dyQ191dmVoLTFZSjRLOEJ1c3NlcVVnTncxSEg4UnRuVDhJOXVDTmlDZTVmVFNsdzRndDdCbHZ2bWJIZ3ZwVVBhWW9SZDJMVUhm?oc=5",
+   "fecha": "2026-12-16",
+   "medio": "Vanguardia Industrial",
    "origen": "Google News"
   },
   {
@@ -91,14 +99,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOEx1RnBxSUxoTnc1LTNsRTNJRHpFQ0g2LW9ZTU5Fam1tNnppa3ltalZHbzducXd0LTlLajRvM3dfekRsLXBPbWR5OXFwZmVBbGdjVUozZG90NGJaNmZVektqTk9sTndsNERxRlBIaDBKcTZ6RTRURzhzcVpqMUxpVkhjTVVzcmdqX1pQb0FuQdIBlAFBVV95cUxOamJNX3NJb2hJdVFMdnVLVTEyX3B3dC0tVjhIc2FWNGkzbzMzRWc2aU9wYVBxTmJQVVJrLXhGeHk4REFGTUFHTUlVQWNUM0lWNkZyMVF2T2h4VExaR1RaRF9GM3Rqa1BibHJVT3Rrejh2VUgtQllUbE1QdjMyYmpDTUd3NTh2cmk3T3BBcTBDUnhXNzd6?oc=5",
    "fecha": "2026-12-09",
    "medio": "Mercados.press",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Alstom",
-   "titulo": "Alstom inicia la fabricación de 47 trenes de pasajeros, pero ¿qué tan mexicanos serán? - Industry & Energy Magazine",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQUJkd0NEclZ3bXlPZHhkZklfNTZlM0MxYzFuN1BjZHhpb2lodkUzaEx6NmhjcjBfMkxIeWx4dm9BRE5mMl9zNTVRby1NOGZQaDd2ZFJYelA2c3FyeVNKRDFxckp0cEVaamlkLU0tNTNLejNiTFduZW13eHZMMzJlalJyREJQOHRDRFlhOUZYTGRUdHVhSUtiMmN4bWdtTTV2LVRia250VVJUc1ZUa19hUXdUWVdlN3BXSmc?oc=5",
-   "fecha": "2026-12-08",
-   "medio": "Industry & Energy Magazine",
    "origen": "Google News"
   },
   {
@@ -119,6 +119,22 @@
   },
   {
    "proveedor": "CAF",
+   "titulo": "Saudi Arabia Railways adjudica a CAF un nuevo contrato de suministro y mantenimiento de trenes - Estrategia Empresarial",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOakNKaTd6VkFVaElHclhZYllXSmpOMTNnRWFVWWpwd0FoN1BXOGk1b2hkNnNVQTZrYTJzX0d2TnZaQ1hScjZvWmszYUk2RVZNZHNZR0hVa1dIZEg0dG5JZVd5eDZuVkZYeG4tbHNTc0drNUx6RTJoSTJLTnh4UzRuRUk1LURhVmR2MW1GcHBkOWtOd2VGcUMtak9KT0NEeVoyOUN0Ql9ZRWs2VnI2eWlNejNYUnVkY0N4NmtHa3A4SlRrajNXMkZVLXR3?oc=5",
+   "fecha": "2026-12-17",
+   "medio": "Estrategia Empresarial",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "CAF",
+   "titulo": "El contrato de 600 millones de CAF en Arabia Saudí vale diez veces el de los trenes de la Línea 5 del metro de Bilbao - BilbaoHiria",
+   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU184M3ZWZFVvZzM3VmFMMXp2eFk0XzY4d1VOUE5RLXd5WEtwNnZMYXNjb3lyRThSblFFS19Ba01lWU5sZFJQNVBLOW1MTVBfLTFmbUlxUDRtVDB3YXFMUTExaUw2ekNYTkl3U1dlUUx1c0tNRGFmS3kxMjQ4djNhU015ZWJiZWJWd2ZFQg?oc=5",
+   "fecha": "2026-12-17",
+   "medio": "BilbaoHiria",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "CAF",
    "titulo": "CAF y tres universidades lanzan diplomado en trenes y metros del país - CAF -banco de desarrollo de América Latina",
    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPREoxOVFsQWl3MlhBb2JaTzZVc3ZuWU4zV3RSNTVwQmN6cjVmQU9YSXZLdnRGd3haTkRpRzVXbHYzQnJZbVgzV1BRbDBKc2ZodDlnV1FmcHk4V2pMa3VPZmpfNUtnQWxVYXZNa2dBUDN0eVd2UXc0X0tKcHRTcFlnRHpVc2JLcGRGd0JiYmxUdVVrX25LSHBiUGI5QTUtSGtaQTQzM28tUjh0VEx6OXpVVmI0amVGdGpFSGxkMmNWRG5yU08tZ0NnSHdRNE1lQ3RydmpMRjFHUExWczVNNElzcWNiVThSdWdJX0JN?oc=5",
    "fecha": "2026-12-16",
@@ -127,34 +143,18 @@
   },
   {
    "proveedor": "CAF",
-   "titulo": "Alemania elige a la española CAF para fabricar 16 trenes eléctricos con un contrato de hasta 400 millones - Energy News",
-   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kT0pOdlJsaGN0dUlJNm5iVHhFRER3cTROMGE3Q0RGZ3lWX21UaXJGZWVYT1puVk5ZMW05YmZmNXVYRXFDUzBjUE1oeUJGSVN2akIyZThnczFTbXRhQnpHX0tVckVNLTNWZnJjanZvQWxCZnFXcE1JbU1XNA?oc=5",
+   "titulo": "CAF logra un contrato de unos 600 millones de euros para suministrar nuevos trenes en Arabia Saudí - ORAIN",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3NuVEl0MWxtTnJxdUI4ckhzT3FWNnZ4cVB5MlJpc2dDX2FZRFFlMWtfTUh3WlFiWXhGaUFuS0UzVzRJZXc4THg3ckE4bHdGMmNyRmNaNmFKTmxRMl81aEM3Ti1uSjAwUHlYTmFlQmc1ZHpOVEx6dnJFcktwdklDNWxqT0ZlbUkyaWZkVDJDcmYxSDZCVjVESTQ0dUVFSVNkNlVvdGhn?oc=5",
    "fecha": "2026-12-16",
-   "medio": "Energy News",
+   "medio": "ORAIN",
    "origen": "Google News"
   },
   {
    "proveedor": "CAF",
-   "titulo": "Saudi Arabia Railways adjudica a CAF el suministro y mantenimiento de trenes por 600 millones de euros - PressDigital",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWY4cHVwQXBkeWtCWDE1bnRzZld3TmxPRVFQTnhYMXFEMWQzWkVNTkhlTzQtNWE0TmVOS2V3ZENnbjFxUzlPMmhpYm44ZVctdng3azRIM1R1T1BrQnVMQkVuazZhUVpBOW5KSWphVy1KR25TY0IyUXQySGg3d1pJQkxIWkpKSUV6VzY4ai1XVHRZbWJ3VGhxZjE1dnhCWmsxUDZHaTBuSmR2SGNOWlMyMEZkaXRlaTdnQzREYjZJZmJDMnlidGNONDIwT3JYSDhDb1pycXUyME9PdndGOVFOOFFLWHU?oc=5",
+   "titulo": "Saudi Arabia Railways adjudica a CAF el suministro y mantenimiento de trenes por 600 millones de euros - Forbes España",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaDBrMGYwd2lBY2w2MUt0ZS1kSTRVbmhRYy1hV2huX3FqMTFTdTJKUUtMamJ3OGRWaURrYzNBTUxWblFvQnZlajhHanpRTUVLWFFVVHBzUVdMRmNlV0lLcjRvUVpyREVDcDdwUWZBZjlIRENVMjRKYXVMVVpIZ2NlZDVOSkFTUEpIQno1VFpISHppVG1qZUVHYURXdUV2ZGFIaUNCQ3ExeWVpQzYwb1R4S29TcUY2OWdLVTEzdmJoa01tN0s5SkJBMDkteDMwWWNkNHNENDFtdFV0QQ?oc=5",
    "fecha": "2026-12-16",
-   "medio": "PressDigital",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "CAF",
-   "titulo": "Arabia Saudí adjudica a CAF un contrato de 600 millones para fabricar y mantener trenes - El Economista",
-   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPR3pVamQ2dlRHc0tidUhycUI3bGZBYzhMZVV1dnlmS09OSTN3aGlsRFJvWll5TmcyN080RktpR1FQbmg5MzJqaUg5R2xXMDU1UGcyc2t5a05NSWZBLUg2cnQ3SFFfUVR6amxVS1dYTWFPemZRa3BhYXFjWDltaDZ5OWRKMWJwUTRWMS1oaF9rYlcwSUlxTU5wZ3lrNUdxWFpEd0MxQzNLbWlTYWp5VmRKdnVXSlpPa2hqWmwxU1BlR0pvdGZvOFY4UmxmSDVFZWZMenMzUGRucWczNWE1LVNlbVd3cVk3cTZ2WWtLNm52QU9LVWkzMlRn0gHiAUFVX3lxTE9JY2wtV2xveHZ4ejUxbmhYRy1BN25KZ1dDUDNudmVaY201dThCZ2hobFV5WDc2VmZIZHMzQzlMLWRJR3dVczlCMmVpVDRSOElPSjg5RW83UmxyV3JWd2ZqUWRFOXRwSHVWdjFjdGtBeW9pTHNDM0p6REJjUmZBOWZsTW9oZi1HZTN3VUlVMHpPVFlvd3o0TWY0a0o5eVphTnpNZmgyNmpPMzgwUGRVQTJXSXNVbGxoQnVSRWpqS3ExUXJYMXNZZ3R6RzFVeWJOa1lXY21aeEdHaXZQWUh2RmZIOHc?oc=5",
-   "fecha": "2026-12-16",
-   "medio": "El Economista",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "CAF",
-   "titulo": "DB Regio y CAF pondrán en servicio trenes propulsados por baterías entre Múnich, Regensburg y Hof, en Alemania - Estrategia Empresarial",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONE9pMzhVdTZjZjZISU1tTFo0TWJ4Y1FXN09nMlNHMWJRQk5rajB5ZU1RMkwtMEp0Vmxsa3Vjak4xM2w0a19vei1lVWFuRTZIdGhtalRxaUhTZTR3ZEt4cXJ4dlpFdjJ0N1VYbTRRYmpuWGp4X0xIRUNkS1NsMGpINTJSSzVPOEI5cjdhS0lKOHcteEFjWWtjT1VIR3BWc194RDZCMVpuMFh2dGhFdHh0cVZlWDIyV1hHRWR2Qk00cHo3dW94VUJ4STVoampMVnZ2Z0ZMejlySWhiZS1T?oc=5",
-   "fecha": "2026-12-15",
-   "medio": "Estrategia Empresarial",
+   "medio": "Forbes España",
    "origen": "Google News"
   },
   {
@@ -171,6 +171,14 @@
    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQXpPYjJ4djR2akxBZEhwNU9hTEdFdWJPN3ZvODktZ2ZNTmY3aGhHbExneVg4TmxYUDJaMGxJUFpEdkptbHJZTENMSU5WTXlkR2ZqRXN5Z2JQNTd0QkV3M2dxQ0hjRFpxZEVSUl94X3VDb01tSG5ub3dtRVNsMjZkNHJLX0dHNzMzb1k0X0hqeXZpRk0ydmw5aDRHbjFTdlAwWUdRbm1BcHpyNHRGbjNhQkt2NWY0TnBNT09ZdGVfWW5pVVV0bC1wV2VvdVhUbXJFNVAyeFFIREtyblg1S0RkWlFyN0pIUjZfcU1N?oc=5",
    "fecha": "2026-12-10",
    "medio": "www.metrolibre.com",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "Hitachi Rail",
+   "titulo": "El consorcio Hitachi Toshiba Supreme se adjudica un pedido adicional de trenes en Taiwán por 124.000 millones JPY - MarketScreener España",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNR2lEblZwRWJ1VzhZQmpnc00waC1YcGIxNlNCZ1NZSWxuQXZVYTdxSHF5c2duVk5NOGRDeTZEdHRKeXRLalcycnNZVVR6UXlvSk9EOFc1TS13SHNYazhnSFllNUNPTG5qdGVYTkVCOGctSlZnVmVJMmZKVDd1eUZQRVAxTHIydWtEMWVnQ2JmckNtenR2NGM4MFRiaXgxSEZubkxva2dXemxXRGp1WjBXQmhBN2I2ZnRrMEtqZDYtY1JjYzA1ZlplTmF4VkJXWDExNnhGRW9wZ1lrbDY0V0MxS0ZtQzN3OXFNMXBlbA?oc=5",
+   "fecha": "2026-12-17",
+   "medio": "MarketScreener España",
    "origen": "Google News"
   },
   {
@@ -206,27 +214,11 @@
    "origen": "Google News"
   },
   {
-   "proveedor": "Hitachi Rail",
-   "titulo": "Hitachi e Iryo envían a la juez sus diagnosis del accidente de Adamuz: el tren iba a 203 kilómetros por hora antes de descarrilar - ABC",
-   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE55ai11dVVRVEdfazBxLXhfQmZXMjJqZ1hMcktOZWdDTkxDcDNBNHlfYmxQdFlkVXg1ZzcyRmpkbTctMkhWU2JGNkN5Z2UzNDJMQW1NblpzVkhLQ3dYODVMb3g4OVZOVkszVnlJUTUxR0FvUC1BaExGbkgwYVRPYWJaZ2lBV3MxTWFJOFFSMmpNMW9maVlTVmhDWTFmWWJoWDB3azExZ2ZpTmttWWU3NXp4bjFVZjJYTnpJ0gHAAUFVX3lxTFAtZUFrQ1MwUGdjcU0wNy1ucm1GUERhSnlBcEpsYUZSQVREN0NnWjlwUm9XR0hLWDhnTkRPOEFuNUdfM091NHo1dkhGT080bmNYLVd6WFFHWUNXVFVyc2FLemVTaGdmUWptUFhjQ2pDaDlSYURUYXFXZXhxLWJsRmxZeldVZnBqVzBFNlpkeE94UlF5elJhOXlYUTE2ZGxUV3Q5MVZOcFdjMEVlNzNLSEczUjZtM2xhSld2aGRNYjZMZw?oc=5",
-   "fecha": "2026-11-19",
-   "medio": "ABC",
-   "origen": "Google News"
-  },
-  {
    "proveedor": "Siemens Mobility",
    "titulo": "Quang Ninh explora la tecnología ferroviaria de alta velocidad de última generación de Siemens Mobility (Alemania). - شبكة تواصل الإخبارية",
    "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SbGxJRlRfSFhKS2RiZGM2cXJtM0tqQ0paX2ptcTNIVUhVTkl3UjBQQk01RlpSdklKVngzbmJ0ZmhvcGk2dWlYM25oWmcxa3VvYkhn?oc=5",
    "fecha": "2026-12-16",
    "medio": "شبكة تواصل الإخبارية",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Siemens Mobility",
-   "titulo": "DB adquiere 105 nuevos trenes a Siemens - infoPLC.net",
-   "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdF8weUlPUklxbWtiUnNxbWl4ZjhvYWZoNDdVWlZMNDNGSVdYb0JCMkZ2N1VFTTNqMk1sLWdCNFlqd2t2MzRDaVZqeC0zSHp3eTVUMjhUWFNnR2FLTnBzYmJDdkY3MHdEV3VZTHFuM1R1VExqZXozdnNHUjR5SHRTNHpnc2tDUQ?oc=5",
-   "fecha": "2026-12-16",
-   "medio": "infoPLC.net",
    "origen": "Google News"
   },
   {
@@ -254,6 +246,38 @@
    "origen": "Google News"
   },
   {
+   "proveedor": "Siemens Mobility",
+   "titulo": "Siemens se adjudica un contrato de más de 1.000 millones EUR de Deutsche Bahn para 105 nuevos trenes de cercanías de la red S-Bahn de Rin-Meno - MarketScreener España",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTEVSdEE3S0xWQVRsWWc3cUstcmwtVmpVNVZ4aHM5aVhHU2F3Q2Y3R1RBNTRpaHhuTTVZZGxEeFVETWdiM19KVUhoZnBNODdvOGZoQVNEVnVjZTE0RWN2aTNFUWlkdTJQQ2dfc2ZDOE1NeTNPVDFVMXFEcDQ3RGRfNGR4NWg1U3NpYWtGZTRsVWF4blJMVDFLVy1vdXZXNTh0YXRPY2Ywd043dlJFUmRHbjVvV0lkTzlYUWFranQyX1RSd3h2b1lGblF6eWVFSjNKTVNtV1R5WS0tNXoyN0dVZXFZY3psdDFob0ZGeg?oc=5",
+   "fecha": "2026-12-15",
+   "medio": "MarketScreener España",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "Stadler",
+   "titulo": "Stadler Valencia fabricará la nueva generación de trenes nocturnos de Francia - Valencia Plaza",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQODBOa0dfSTc5UHBmLTc2MlJWRkhUaVRNRzlwdHRZTzlzQ3hudGlNUXI2VWtmc2dobURIanFXNzNuX19Xc1FZNjI1ejVWYjhYWHdoVkZHQXAzNWtQYXdhdElhM2gzSXZWTV9INTZUWEFiWk8wbkxwVm1qNlc2WGtIUWlhcE5HMEVVbzJpR0NDa0VITG1MNHVSMjdqVzhzQVR3YTB3R3B2VmRyT2dpdVlpZlB6S0Q4R2ZZczdDSndDMzZJR0pDOWc?oc=5",
+   "fecha": "2026-12-17",
+   "medio": "Valencia Plaza",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "Stadler",
+   "titulo": "Stadler fabricará las locomotoras para los trenes nocturnos franceses - Levante-EMV",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHc0YzhFZVo1b3hqd1NMYy1CSmZqbzdPeVN4a1NkR3FkTDVKdDZNVElOamlCbjFxelRJZVVkeFhSaDBvbC1PS09jZmduT05RME5sUnRuYTF0ZU9kTmFNdThuUEllSkwwS25rbTFYV1UwcGR2aUdlbi1pM0d3d1hodlRMWVVIMEZ3UUdQc2s1cTN6RXgxV05RcEJEdC1ZOVptNUxPQldOSWM1WmxDd3JxaGRzSUhPV3FtUUHSAb8BQVVfeXFMTURoc3ZobkE5elZDaV9NNUZ3cUl4UVk3OWVCOVBwVFVFVldKT0RzQzBNTmFhVkd0Sl9ySWN3NlhCeGRIVTJrdFJqRC1ZVXdJOGdFYVEtckZWbzJTd0h4Y1d6aFIxZEE3OVhDZ3Z2Z1ZOY0ppeGJjQ21KMHIyY2g3b1RuVkNqaTlhVUNJNFJnUFpLSXJVNGxJaEUwVzNVYVNvbTZJWHNDejRSRXZaZkFsa2ZFVGtFS0k2ZGJBa3BaSlU?oc=5",
+   "fecha": "2026-12-17",
+   "medio": "Levante-EMV",
+   "origen": "Google News"
+  },
+  {
+   "proveedor": "Stadler",
+   "titulo": "Stadler construirá 27 locomotoras en Albuixech para trenes nocturnos de Francia - Levante-EMV",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmNFaUlTaG5EUXVjYUg3V1JCb0h3aS1qMmpMcWFnLWdfeVcwd1I5eVJ2WTBMYzVYdWV3czM3N3dXVkp6bXFvc19XeU9ER0FtRmt0UGVuRWQtUERmeTNrT0tWYnZIQ1dUQ3NxZWs5MUI5VktyMFl5Tm9mV3FVb1ZkQ2Rhbm9GUmdXQU1RZ1pWTkpTbWoyVmpuakpaTlMxWnVMZXMtMlhpNV9XZw?oc=5",
+   "fecha": "2026-12-17",
+   "medio": "Levante-EMV",
+   "origen": "Google News"
+  },
+  {
    "proveedor": "Stadler",
    "titulo": "Stadler Valencia fabricará las nuevas locomotoras para los trenes nocturnos franceses - El Economista",
    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa19UWWxiMkdOaWR5ZUFOVVhvNVdvb1FqVjgxanNLZXlhRGlzeHUyenVnb1lQdE0ycmpNTFBjS3FXcF85RmFmNXJBR2ZPbHZaeG56aV83SVFXUlJ3SldORERmNW5NOWNLNURIY2RJenZ2X19KSTdyRUFFblJJcllYWkFtS0J2UkxQUWVnQ1JuRUxvUlE4TFJ5YmhTaGNhQkUtZ3J4dE9VZXVyQ3BHckVmQmFNXzI0ZzB6LXVJTEF3MG9iNXJHdFpBMTduOF9UQTZfYmRYakNzSzF6WEpKZnFZeTdBYTNsWkxQcjhPTzBPYVRVWlpW0gHfAUFVX3lxTE01TFhVWW1Cd1NsN2sxUTJ3WVhYWUZhcmNIcEE0U2M0Q3ROc3ZpSjBpbFJTVkRRNUVvT1FucGNsNGpoS0s5b0xvbnNIcDBlRlo1WW5Pc1NuN2tRbjFSOXJkeFduNGtYdlRQRXNKejNJdUdtSWJlS0VsZGVxUmdCOFZETnd5YUJDVUI2QlJNckxic0FCSHBJbnBsRndsUC1qZUlyeVo2WUN2a0huUHE5UXBoek9JR2xiNWlIRmFrT0hLbDNJdlVpdTlpSi00ZFRDRGpwSFF5Z0VZbzc4QUF3aWc?oc=5",
@@ -267,30 +291,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNamJBSUNPaElJelRIckNWaGVRel85bXVoMi14MjNmUG1tU1dBZGNPWFRhdm9DMXptODZaa0ZCamRmRXBBYmFEZDJCcVBQUHYzRVhVclpNSk1TeldxTC1KUkRmRDNLVWVPOTZVVGlPVUNBZGdkX3F6aFo2SFRtV0ZNYjdkN3RzZE5Da3JDRGZfaUlqb0hNc054QmZKZ3Nfc3JWN0FHVmVET1dzRU12YV9CSTY5bXRISDVYRXJOb2dYSVVqblNab19jcjgtVmE5UnBURS1oNlhkamlxdw?oc=5",
    "fecha": "2026-12-16",
    "medio": "Empresa Exterior",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Stadler",
-   "titulo": "Stadler Valencia, familias que nunca han dejado de construir trenes - Levante-EMV",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1RtMjRPS3FkY1VpdmhqZWhWc21tU3E2clNCZVFTNlJNRGdfVk96UTRSU1dZbS1STUFpS1o1UUZvUFkySjhqV2VaQkt2cFo0QjFJWVdyTUxIU0E4NVhSOEN6ZWl4OGNDc2tSOGhuR0JoMDRicEJNNWhyYnIzWHktUlhvcGc2YVlzQ2VReTFQYTg2VkVIMnozM2tiRDdJR1QwMnhzTTEwQnZpSjVveHFnUENmR3RTZ9IBuwFBVV95cUxQZmZxYVM3UDNxZGlscDBkMjJkT1VJRFJOY2MxZUpRRHA0blNRTmtkVXhoUmdkM2dzM1BaUG1SbnJQT2lIV0FvX3d3aHhsRk9VNXBseTNvVzdCRjdjV3RZYUlMeF9rTnBuUDFRX091Y21KRWgtMGFuS0Y4Q3JrUEN6VlluS19qTVBaT3p0bGlSeG1kTzJ1RFpYdDBjUEFJalU1VHI3RlpHcXd1ZU9LZGJiUUF3bUNhRFVYT21n?oc=5",
-   "fecha": "2026-12-13",
-   "medio": "Levante-EMV",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Stadler",
-   "titulo": "Stadler fabricará en Valencia hasta 55 locomotoras híbridas para la suiza SBB Cargo - El Economista",
-   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1Z5UUpBbFhDR2t0eDNSX1NENmZkOG5wdGdpNk5tb1Nqbnc1cUMxMjNrSDFKV184c0NJZ1dtVFJ3clFTX0QySGJfYjg4TkF3WlBSaXN4aEpKRW9TVzUyT2RncFBoVHZMZ21VMHduVUYzcEtzQnVNZ0JnTVVBdjJNYThNZ3J4ZnFDX29GMUNVY1F5a21TOHNjbzdRei1HVlJKSU4xb1kzRFFvQ05QU2JFQzF0UWlFaVM5WWdfVElBdXdHU19pdWM1REZMZGZiWmZaOXVreGdMTGtTZFdseWVFVlBMaW5pV19UeHlSZlJPSW5VZ9IB3AFBVV95cUxQOGhZTWlnNDdFdVFyNXhGVTJCQ3phSWJGRkxCV3RIUk9hd0ZFVm9pakZHektIbmF1QjFfYXJRZlRfX2tsZExaUG9rQTJsX1lSLTBHbEtGREJmOFFfMlgzVFZDLXNlQjUyQ1FkLXg0M0xVaFR1WERCb3ltQndyUzY1elhTazNUQWsySHp4V2JSWVVrUWJud1IydjlTaG5qTG5iSUJlcmljVkFPcThUcG54czY0dk91MGRyUTVwUmdsVDJKTVVqMzBNNmx6X05KbHhtY3NEQUNtb2FQUmNn?oc=5",
-   "fecha": "2026-12-09",
-   "medio": "El Economista",
-   "origen": "Google News"
-  },
-  {
-   "proveedor": "Stadler",
-   "titulo": "Stadler llevó su propuesta de tren-tram al Senado (y cuestionó la comparación de costos con el BRT) - InfoNegocios Uruguay",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeDhPRHZFOGVTVHRSa3dUaVdmTU1LdGpiYm42YjNQczB2UTlXaVdKVzFzZThneHpPOHppMmk2VnlaOVRHWEJNTGItTGl4eU5MMlhkMjFMVS1jTlJqR0NnU1ZHQVd5OGVHZ2Z1R0tWSHlaLXZ3RTI3cDRmM2tiYjJEQlE5Ymw5MUVCd0U4VVQwMTlLcnpGOS1IYjRPTnQ1d0k1aXJkZkdkbHZ1aHJ2VTlFMUQwdUlBeVFnTTNWUUF3MzM5WkxWVzBQYmJ0UdIBywFBVV95cUxPeDhPRHZFOGVTVHRSa3dUaVdmTU1LdGpiYm42YjNQczB2UTlXaVdKVzFzZThneHpPOHppMmk2VnlaOVRHWEJNTGItTGl4eU5MMlhkMjFMVS1jTlJqR0NnU1ZHQVd5OGVHZ2Z1R0tWSHlaLXZ3RTI3cDRmM2tiYjJEQlE5Ymw5MUVCd0U4VVQwMTlLcnpGOS1IYjRPTnQ1d0k1aXJkZkdkbHZ1aHJ2VTlFMUQwdUlBeVFnTTNWUUF3MzM5WkxWVzBQYmJ0UQ?oc=5",
-   "fecha": "2026-11-18",
-   "medio": "InfoNegocios Uruguay",
    "origen": "Google News"
   },
   {
