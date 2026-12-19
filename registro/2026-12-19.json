@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-12-19",
+ "hora_utc": "15:46",
+ "segundos": 507,
+ "fichas": 41,
+ "abren": 32,
+ "nombran_el_producto": 31,
+ "con_fecha_del_dato": 11,
+ "no_abren": [
+  "dg-cable-doppelmayr",
+  "dg-cable-poma",
+  "en-brt-abb",
+  "en-cable-doppelmayr",
+  "en-metro-abb",
+  "rs-cable-poma",
+  "sc-brt-trapeze",
+  "sc-cable-doppelmayr",
+  "sc-tram-thales"
+ ],
+ "proveedores": 18,
+ "novedades": 30,
+ "proveedores_con_rss_propio": [
+  "Clever Devices",
+  "Kempower"
+ ],
+ "errores_de_novedades": []
+}
