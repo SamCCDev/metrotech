@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-20",
+ "hora_utc": "16:01",
+ "segundos": 394,
+ "fichas": 41,
+ "abren": 36,
+ "nombran_el_producto": 34,
+ "con_fecha_del_dato": 13,
+ "no_abren": [
+  "dg-cable-doppelmayr",
+  "en-brt-abb",
+  "en-cable-doppelmayr",
+  "en-metro-abb",
+  "sc-cable-doppelmayr"
+ ],
+ "proveedores": 18,
+ "novedades": 0,
+ "proveedores_con_rss_propio": [
+  "Clever Devices",
+  "Kempower",
+  "Trapeze"
+ ],
+ "errores_de_novedades": [
+  "ABB: Google News: HTTPError",
+  "Alstom: Google News: HTTPError",
+  "BYD: Google News: HTTPError",
+  "CAF: Google News: HTTPError",
+  "Clever Devices: Google News: HTTPError",
+  "Doppelmayr: Google News: HTTPError",
+  "Heliox: Google News: HTTPError",
+  "Hitachi Rail: Google News: HTTPError",
+  "INIT: Google News: HTTPError",
+  "Kempower: Google News: HTTPError",
+  "Leitner: Google News: HTTPError",
+  "Masabi: Google News: HTTPError",
+  "POMA: Google News: HTTPError",
+  "Siemens Mobility: Google News: HTTPError",
+  "Stadler: Google News: HTTPError",
+  "Thales: Google News: HTTPError",
+  "Trapeze: Google News: HTTPError",
+  "Volvo Buses: Google News: HTTPError"
+ ]
+}
