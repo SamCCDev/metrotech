@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-23",
+ "hora_utc": "17:45",
+ "segundos": 326,
+ "fichas": 41,
+ "abren": 36,
+ "nombran_el_producto": 33,
+ "con_fecha_del_dato": 13,
+ "no_abren": [
+  "dg-cable-doppelmayr",
+  "en-brt-abb",
+  "en-cable-doppelmayr",
+  "en-metro-abb",
+  "sc-cable-doppelmayr"
+ ],
+ "proveedores": 18,
+ "novedades": 27,
+ "proveedores_con_rss_propio": [
+  "Clever Devices",
+  "Kempower",
+  "Trapeze"
+ ],
+ "errores_de_novedades": [
+  "Volvo Buses: Google News: HTTPError"
+ ]
+}
