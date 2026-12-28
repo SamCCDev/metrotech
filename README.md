@@ -35,6 +35,10 @@ python tests/test_ui.py
 
 This is a demonstration prototype. The Metro does not use it and did not commission it. The daily check confirms that a source is still online and names the product; it does not confirm that the claim is true.
 
+## License
+
+The [MIT license](LICENSE) covers the code written for this project. It does not cover the supplier information, product names, trademarks and linked pages in the records, the text of the Medellín Metro challenge, or third-party libraries used to run the tests.
+
 ---
 
 ## En español
